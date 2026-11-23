@@ -1,3 +1,16 @@
 {
-	
+    "format": "pmodz-autocat",
+    "version": 1,
+    "categories": [
+        { "path": "Vehicles/KI5", "collapsed": true }
+    ],
+    "rules": [
+        { "category": "Libraries", "priority": 10, "match": { "modId": ["*Lib", "*Library", "*Framework"] } },
+        { "category": "Vehicles/KI5", "match": { "author": "KI5" } },
+        { "category": "Vehicles/Tsar", "match": { "author": "Tsar*" } },
+        { "category": "Vehicles", "match": { "tag": "Vehicles" } },
+        { "category": "Maps", "match": { "tag": "Map" } },
+        { "category": "UI", "match": { "tag": "Interface" } },
+        { "category": "Weapons", "match": { "tag": "Weapons" }, "not": { "tag": "Vehicles" } }
+    ]
 }
