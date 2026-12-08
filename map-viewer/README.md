@@ -27,6 +27,10 @@ To test before publishing: place the file in `%APPDATA%\pmodz\map-viewer.local\<
 ```json
 {
   "name": "Wheatfield Town",
+  "hide-name": false,
+  "cities": {
+    "Alton": [15549, 10000]
+  },
   "pois": [
     {
       "id": "muldraugh:rosewood-fire-department",
@@ -42,6 +46,8 @@ To test before publishing: place the file in `%APPDATA%\pmodz\map-viewer.local\<
 ```
 
 - `name` (optional): overrides the city names for this map (city labels from its `worldmap-annotations.lua` or `map.info`). Has no effect for `muldraugh`.
+- `hide-name` (optional): `true` hides every city name the app found for this map (from its `worldmap-annotations.lua` or `map.info`). `name` then has no effect. Use it with `cities` to replace wrong or duplicated names.
+- `cities` (optional): city names to add, as `"Name": [x, y]` in tiles, using the game's coordinates (original position for a modded map, like POIs). They are displayed like the map's own city names, with or without `hide-name`.
 - `pois`: points of interest.
   - `id`: unique identifier in the form `<key>:<lowercase-name-with-hyphens>` (`muldraugh:west-point-fire-department`). It must never change once published, even if the name changes: other files use it to invalidate POIs. A POI without an `id` is displayed but cannot be invalidated.
   - `name`: name shown on hover and on the card. Object per language (`en`, `fr`, …) or plain string (treated as `en`).
