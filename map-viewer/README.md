@@ -1,0 +1,57 @@
+# pModZ Viewer Data
+
+pModZ reads these files for the Maps page Viewer tab: fixed city names and points of interest (POIs), without updating the app.
+
+## Files
+
+- `maps-versions.json`: the list of maps that have data, along with their version.
+- `<key>-data.json`: data for a map. `muldraugh` is the vanilla map (all vanilla POIs, across all cities); it is always loaded.
+
+```json
+{
+  "muldraugh": "0.0.1",
+  "WheatfieldTown": "0.0.1"
+}
+```
+
+For a modded map, the key is the mod ID or the map folder name (`media/maps/<folder>`), case-insensitive. The file is only loaded if that mod is enabled in the profile and its map is active.
+
+## Updating
+
+Edit the `<key>-data.json` file, then **change its version** in `maps-versions.json` (any different value). pModZ checks `maps-versions.json` at most every 30 minutes and only downloads files whose version has changed or that it does not have yet. Offline, it keeps the last copy (`%APPDATA%\pmodz\cache\map-viewer\`).
+
+To test before publishing: place the file in `%APPDATA%\pmodz\map-viewer.local\<key>-data.json`. It takes precedence over the repository file, with no version needed.
+
+## `<key>-data.json` Format
+
+```json
+{
+  "name": "Wheatfield Town",
+  "pois": [
+    {
+      "id": "muldraugh:rosewood-fire-department",
+      "name": { "en": "Rosewood Fire Department", "fr": "Caserne de pompiers de Rosewood" },
+      "type": "FireDepartment",
+      "position": { "x": 8138, "y": 11735 },
+      "description": { "en": "<p>…</p>", "fr": "<p>…</p>" },
+      "custom-icon": false
+    }
+  ],
+  "invalidate-pois": ["muldraugh:west-point-train-station"]
+}
+```
+
+- `name` (optional): overrides the city names for this map (city labels from its `worldmap-annotations.lua` or `map.info`). Has no effect for `muldraugh`.
+- `pois`: points of interest.
+  - `id`: unique identifier in the form `<key>:<lowercase-name-with-hyphens>` (`muldraugh:west-point-fire-department`). It must never change once published, even if the name changes: other files use it to invalidate POIs. A POI without an `id` is displayed but cannot be invalidated.
+  - `name`: name shown on hover and on the card. Object per language (`en`, `fr`, …) or plain string (treated as `en`).
+  - `type` (optional): category, which selects the icon, its color, and the translated label. Recognized types (ignoring case, hyphens, and spaces): `FireDepartment`, `Police`, `Hospital`, `Pharmacy`, `GroceryStore`, `Restaurant`, `Cafe`, `Bar`, `GasStation`, `GunStore`, `Hardware`, `Mechanic`, `Clothing`, `Bookstore`, `Library`, `Hotel`, `School`, `Bank`, `Church`, `Warehouse`, `Military`, `Motel`, `TrailerPark`, `Farm`, `Prison`, `Office`, `PostOffice`, `ElectronicsStore`, `SportsStore`, `Mall`, `Museum`, `TrainStation`, `Airport`, `Boat`, `Camping`, `Lumberjacks`, `GatedCommunity`, `HorseRanch`, `Race`, `Stadium`, `Park`, `Shop`, `Factory`, `Government`, `Cemetery`, `Theater`, `Media`, `Gym`, `Brewery`, `Utility`, `Abandoned`, `Entertainment`, `CommunityCenter`, `Other`, and some synonyms (`FireStation`, `Clinic`, `Supermarket`, `Garage`, `Jail`, `Ranch`, `Store`, `TownHall`, `Cinema`, `Distillery`, …). An unknown type keeps a generic icon and is displayed as-is (`GolfCourse` → "Golf Course").
+  - `position`: `x`, `y` in tiles, using the game's coordinates (for a modded map, its original position: pModZ applies the offset itself if the map was moved).
+  - `description` (optional): card text, per language or plain string. Limited HTML: `p`, `br`, `b`, `strong`, `i`, `em`, `u`, `s`, `small`, `span`, `ul`, `ol`, `li`, `h3`, `h4`, `blockquote`, `hr`. Other tags are reduced to their text (links, images, and scripts removed), and all attributes are ignored.
+  - `custom-icon` (optional): `false`, or the name of a type to use its icon without changing the displayed category.
+
+- `invalidate-pois` (optional): list of POI `id`s not to display, regardless of which map declares them. Used when a modded map removes or moves a location (vanilla or from another mod). Only applies if the file is loaded (mod enabled, map active). A moved location is invalidated here and then redeclared in `pois` with a new `id` (`<mod key>:…`).
+
+Language: the app's language, otherwise `en`, otherwise the first available one.
+
+A place name from the in-game map (`text-place` from `worldmap-annotations.lua`) is hidden when a POI with the same name (in any language) is within 400 tiles.
