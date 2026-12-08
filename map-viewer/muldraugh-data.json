@@ -1,3 +1,20 @@
 {
-  "pois": []
+  "pois": [
+    {
+      "name": {
+        "en": "Rosewood Fire Department",
+        "fr": "Caserne de pompiers de Rosewood"
+      },
+      "type": "FireDepartment",
+      "position": {
+        "x": 8138,
+        "y": 11735
+      },
+      "description": {
+        "en": "<p>The Rosewood Fire Department is an iconic building in the city, providing essential services for the safety and protection of citizens.</p><p>If the world were to collapse, it would be the perfect place to take refuge.</p>",
+        "fr": "<p>La caserne de pompiers de Rosewood est un bâtiment emblématique de la ville, offrant des services essentiels pour la sécurité et la protection des citoyens.</p><p>Si le monde s'écroulait, ce serait l'endroit parfait où se réfugier.</p>"
+      },
+      "custom-icon": false
+    }
+  ]
 }
