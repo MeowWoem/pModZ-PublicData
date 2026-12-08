@@ -7224,6 +7224,23 @@
         "fr": "<p>Une petite église modeste où Rosewood priait chaque dimanche pour la pluie, de bonnes récoltes et une meilleure saison de football.</p><p>Les prières sont toujours les bienvenues. Les réponses, un peu moins.</p>"
       },
       "custom-icon": false
+    },
+    {
+      "id": "muldraugh:mad-trapper-camp",
+      "name": {
+        "en": "Mad Trapper's Camp",
+        "fr": "Le camp du trappeur fou"
+      },
+      "type": "Camping",
+      "position": {
+        "x": 3375,
+        "y": 6478
+      },
+      "description": {
+        "en": "<p>A sketchy trapper camp near Sunderland Hills, complete with a cage, skulls on stakes, and questionable stains.</p><p>The trapper is gone, though the hospitality remains.</p>",
+        "fr": "<p>Un camp de trappeur louche à deux pas de Sunderland Hills, avec cage, crânes sur pieux et taches douteuses.</p><p>Le trappeur a disparu, mais son sens de l'accueil est intact.</p>"
+      },
+      "custom-icon": false
     }
   ]
 }
