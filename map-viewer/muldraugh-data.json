@@ -27,8 +27,8 @@
         "y": 11734
       },
       "description": {
-        "en": "",
-        "fr": ""
+        "en": "<p>Rosewood's finest kept the peace in a town where the biggest crime used to be double parking.</p><p>Today the lockers are still full of riot gear and shotguns. The officers? Let's say they are no longer taking statements.</p>",
+        "fr": "<p>Les meilleurs de Rosewood maintenaient l'ordre dans une ville où le pire délit était le stationnement en double file.</p><p>Aujourd'hui, les casiers sont encore pleins de matériel anti-émeute et de fusils à pompe. Les agents ? Disons qu'ils ne prennent plus les dépositions.</p>"
       },
       "custom-icon": false
     },
@@ -43,8 +43,552 @@
         "y": 11609
       },
       "description": {
-        "en": "",
-        "fr": ""
+        "en": "<p>A solid vault, thick walls and stacks of cash that are now worth exactly the paper they are printed on.</p><p>Excellent kindling, though.</p>",
+        "fr": "<p>Un coffre solide, des murs épais et des liasses de billets qui valent désormais exactement le prix du papier.</p><p>Par contre, c'est un excellent allume-feu.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Kentucky State Prison",
+        "fr": "Prison d'État du Kentucky"
+      },
+      "type": "Prison",
+      "position": {
+        "x": 7624,
+        "y": 11792
+      },
+      "description": {
+        "en": "<p>High walls, barbed wire, guard towers: the most secure building in the county. The architects just assumed the danger would come from the inside.</p><p>Breaking in is now more popular than breaking out.</p>",
+        "fr": "<p>Hauts murs, barbelés, miradors : le bâtiment le plus sûr du comté. Les architectes partaient juste du principe que le danger viendrait de l'intérieur.</p><p>S'y introduire est désormais plus tendance que s'en évader.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Brandenburg Detention Center",
+        "fr": "Centre de détention de Brandenburg"
+      },
+      "type": "Prison",
+      "position": {
+        "x": 1385,
+        "y": 5877
+      },
+      "description": {
+        "en": "<p>A smaller, cosier version of the state prison, for when you only need a few hundred locked doors between you and the rest of the world.</p>",
+        "fr": "<p>Une version plus petite et plus intime de la prison d'État, pour quand quelques centaines de portes verrouillées entre vous et le monde suffisent.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Louisville General Hospital",
+        "fr": "Hôpital général de Louisville"
+      },
+      "type": "Hospital",
+      "position": {
+        "x": 12958,
+        "y": 2042
+      },
+      "description": {
+        "en": "<p>The biggest hospital in the region, and the place where everybody went when they started feeling a bit feverish.</p><p>Which is exactly why you should think twice before going in.</p>",
+        "fr": "<p>Le plus grand hôpital de la région, là où tout le monde s'est précipité dès les premiers signes de fièvre.</p><p>C'est justement pour ça qu'il faut y réfléchir à deux fois avant d'entrer.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "St. Peregrin Hospital",
+        "fr": "Hôpital St. Peregrin"
+      },
+      "type": "Hospital",
+      "position": {
+        "x": 12414,
+        "y": 3674
+      },
+      "description": {
+        "en": "<p>Named after the patron saint of the sick. He clearly had a very busy week in July 1993.</p>",
+        "fr": "<p>Nommé d'après le saint patron des malades. Il a visiblement eu une semaine très chargée en juillet 1993.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Sunderland Hills Sanatorium",
+        "fr": "Sanatorium de Sunderland Hills"
+      },
+      "type": "Hospital",
+      "position": {
+        "x": 4038,
+        "y": 6490
+      },
+      "description": {
+        "en": "<p>A quiet place in the hills where people came to rest and recover.</p><p>It is still very quiet. Mostly.</p>",
+        "fr": "<p>Un endroit paisible dans les collines, où l'on venait se reposer et guérir.</p><p>C'est toujours très calme. En général.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Louisville State University",
+        "fr": "Université d'État de Louisville"
+      },
+      "type": "School",
+      "position": {
+        "x": 12412,
+        "y": 2257
+      },
+      "description": {
+        "en": "<p>Thousands of students, a library full of skill books and a campus that never sleeps. Not anymore, at least.</p>",
+        "fr": "<p>Des milliers d'étudiants, une bibliothèque pleine de livres de compétences et un campus qui ne dort jamais. Plus jamais, en tout cas.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Grand Ohio Mall",
+        "fr": "Grand Ohio Mall"
+      },
+      "type": "Mall",
+      "position": {
+        "x": 13577,
+        "y": 1332
+      },
+      "description": {
+        "en": "<p>Every shop you could dream of under one roof, and a food court that smells exactly like you would expect after a few weeks without electricity.</p><p>Black Friday crowds, but every day.</p>",
+        "fr": "<p>Toutes les boutiques imaginables sous un même toit, et une aire de restauration qui sent exactement ce qu'on imagine après quelques semaines sans électricité.</p><p>La foule du Black Friday, mais tous les jours.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Crossroads Mall",
+        "fr": "Crossroads Mall"
+      },
+      "type": "Mall",
+      "position": {
+        "x": 13936,
+        "y": 5832
+      },
+      "description": {
+        "en": "<p>A crossroads indeed: go left for the clothes, right for the tools, and straight ahead for the horde.</p>",
+        "fr": "<p>Un carrefour, en effet : à gauche les vêtements, à droite les outils, et tout droit la horde.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Pondview Shopping Center",
+        "fr": "Centre commercial Pondview"
+      },
+      "type": "Mall",
+      "position": {
+        "x": 1910,
+        "y": 6370
+      },
+      "description": {
+        "en": "<p>A nice view on the pond, plenty of parking spaces and absolutely no queue at the checkout.</p>",
+        "fr": "<p>Une jolie vue sur l'étang, des places de parking à volonté et plus aucune file aux caisses.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Cardinal Plaza",
+        "fr": "Cardinal Plaza"
+      },
+      "type": "Mall",
+      "position": {
+        "x": 12851,
+        "y": 1317
+      },
+      "description": {
+        "en": "<p>Right in the heart of downtown Louisville. Prime real estate, if you are not too picky about the neighbours.</p>",
+        "fr": "<p>En plein cœur du centre-ville de Louisville. Un emplacement de premier choix, si l'on n'est pas trop regardant sur le voisinage.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Havisham Hotel",
+        "fr": "Hôtel Havisham"
+      },
+      "type": "Hotel",
+      "position": {
+        "x": 12653,
+        "y": 1317
+      },
+      "description": {
+        "en": "<p>Luxury rooms, room service and a view over the city. Check-in is permanent, check-out is optional.</p>",
+        "fr": "<p>Chambres de luxe, service en chambre et vue sur la ville. L'arrivée est définitive, le départ facultatif.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "St. Michael's Cathedral",
+        "fr": "Cathédrale St. Michael"
+      },
+      "type": "Church",
+      "position": {
+        "x": 12751,
+        "y": 1403
+      },
+      "description": {
+        "en": "<p>Many people came here to pray when the end began. Judging by the results, the line was busy.</p>",
+        "fr": "<p>Beaucoup sont venus prier ici quand la fin a commencé. À en juger par le résultat, la ligne était occupée.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Louisville Bruiser Factory",
+        "fr": "Usine Bruiser de Louisville"
+      },
+      "type": "Warehouse",
+      "position": {
+        "x": 13302,
+        "y": 1232
+      },
+      "description": {
+        "en": "<p>Whatever they made here, they made a lot of it. Big halls, lots of shelves, and plenty of room for very bad surprises.</p>",
+        "fr": "<p>Quoi qu'on y fabriquait, on en fabriquait beaucoup. De grands halls, des étagères à perte de vue, et beaucoup de place pour de très mauvaises surprises.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Louisville Expo Center",
+        "fr": "Parc des expositions de Louisville"
+      },
+      "type": "Museum",
+      "position": {
+        "x": 12976,
+        "y": 1292
+      },
+      "description": {
+        "en": "<p>Built to welcome huge crowds. It worked a little too well.</p>",
+        "fr": "<p>Conçu pour accueillir des foules immenses. Ça a un peu trop bien marché.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Louisville International Airport",
+        "fr": "Aéroport international de Louisville"
+      },
+      "type": "Airport",
+      "position": {
+        "x": 15466,
+        "y": 2914
+      },
+      "description": {
+        "en": "<p>All flights are cancelled until further notice. Please do not leave your luggage unattended, and please do not leave yourself unattended either.</p>",
+        "fr": "<p>Tous les vols sont annulés jusqu'à nouvel ordre. Merci de ne pas laisser vos bagages sans surveillance, et de ne pas vous laisser vous-même sans surveillance non plus.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Louisville Train Station",
+        "fr": "Gare de Louisville"
+      },
+      "type": "TrainStation",
+      "position": {
+        "x": 12811,
+        "y": 2472
+      },
+      "description": {
+        "en": "<p>The trains stopped running a while ago. The last passengers, however, are still waiting on the platform.</p>",
+        "fr": "<p>Les trains ne circulent plus depuis un moment. Les derniers voyageurs, eux, attendent toujours sur le quai.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Trainyard",
+        "fr": "Gare de triage"
+      },
+      "type": "TrainStation",
+      "position": {
+        "x": 11651,
+        "y": 9890
+      },
+      "description": {
+        "en": "<p>Rows of freight cars full of who-knows-what. Every one of them is a lottery ticket: sometimes it is supplies, sometimes it is company.</p>",
+        "fr": "<p>Des rangées de wagons de marchandises remplis de Dieu sait quoi. Chacun est un ticket à gratter : parfois des provisions, parfois de la compagnie.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Bright Valley Trailer Park",
+        "fr": "Parc de caravanes Bright Valley"
+      },
+      "type": "TrailerPark",
+      "position": {
+        "x": 2733,
+        "y": 6286
+      },
+      "description": {
+        "en": "<p>The valley is not that bright anymore, but the trailers are still there, with thin walls and doors that open with a firm look.</p>",
+        "fr": "<p>La vallée n'est plus si lumineuse, mais les caravanes sont toujours là, avec leurs murs fins et leurs portes qui s'ouvrent d'un regard appuyé.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Dixie Trailer Park",
+        "fr": "Parc de caravanes Dixie"
+      },
+      "type": "TrailerPark",
+      "position": {
+        "x": 11625,
+        "y": 8830
+      },
+      "description": {
+        "en": "<p>A tight-knit community where everyone knew everyone. They still all hang out together, just a bit more slowly.</p>",
+        "fr": "<p>Une communauté soudée où tout le monde se connaissait. Ils traînent toujours ensemble, juste un peu plus lentement.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Scenic Grove Trailer Park",
+        "fr": "Parc de caravanes Scenic Grove"
+      },
+      "type": "TrailerPark",
+      "position": {
+        "x": 5381,
+        "y": 6006
+      },
+      "description": {
+        "en": "<p>The grove is still scenic. The residents, less so.</p>",
+        "fr": "<p>Le bosquet est toujours pittoresque. Les résidents, un peu moins.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Camp Fitzgerald",
+        "fr": "Camp Fitzgerald"
+      },
+      "type": "Camping",
+      "position": {
+        "x": 13814,
+        "y": 6703
+      },
+      "description": {
+        "en": "<p>Canoes, campfires and ghost stories. The ghost stories have become a lot more realistic.</p>",
+        "fr": "<p>Canoës, feux de camp et histoires qui font peur. Les histoires qui font peur sont devenues nettement plus réalistes.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Camp Arthur",
+        "fr": "Camp Arthur"
+      },
+      "type": "Camping",
+      "position": {
+        "x": 8313,
+        "y": 14590
+      },
+      "description": {
+        "en": "<p>A summer camp in the woods: fresh air, cabins and bunk beds. Perfect for a holiday that never ends.</p>",
+        "fr": "<p>Une colonie de vacances dans les bois : grand air, chalets et lits superposés. Parfait pour des vacances qui ne finissent jamais.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Camp Camus",
+        "fr": "Camp Camus"
+      },
+      "type": "Camping",
+      "position": {
+        "x": 4795,
+        "y": 7925
+      },
+      "description": {
+        "en": "<p>Named, maybe, after the author of <i>The Plague</i>. Somebody had a sense of humour.</p>",
+        "fr": "<p>Nommé peut-être d'après l'auteur de <i>La Peste</i>. Quelqu'un avait le sens de l'humour.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Knox Boundary Camp",
+        "fr": "Camp de la frontière de Knox"
+      },
+      "type": "Military",
+      "position": {
+        "x": 12518,
+        "y": 4258
+      },
+      "description": {
+        "en": "<p>A temporary camp set up by the army in the Louisville quarantine zone, to keep the infection on one side of the fence.</p><p>Spoiler: the fence lost.</p>",
+        "fr": "<p>Un camp provisoire installé par l'armée dans la zone de quarantaine de Louisville, pour garder l'infection d'un côté de la clôture.</p><p>Spoiler : la clôture a perdu.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "McCoy's Logging",
+        "fr": "Exploitation forestière McCoy"
+      },
+      "type": "Lumberjacks",
+      "position": {
+        "x": 10321,
+        "y": 9331
+      },
+      "description": {
+        "en": "<p>Axes, chainsaws and enough logs to build a fort. If you ever wanted a career change, the position is open.</p>",
+        "fr": "<p>Des haches, des tronçonneuses et assez de bois pour bâtir un fort. Si vous rêviez d'une reconversion, le poste est libre.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Meadshire Estate",
+        "fr": "Domaine de Meadshire"
+      },
+      "type": "GatedCommunity",
+      "position": {
+        "x": 4121,
+        "y": 9415
+      },
+      "description": {
+        "en": "<p>A gated community with walls, a guarded entrance and lovely lawns: basically a prison where the inmates paid for the privilege.</p><p>Now the walls are finally useful.</p>",
+        "fr": "<p>Une résidence fermée avec murs, entrée gardée et jolies pelouses : en gros une prison dont les détenus payaient pour le privilège.</p><p>Au moins, les murs servent enfin à quelque chose.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Pony Roam-O",
+        "fr": "Pony Roam-O"
+      },
+      "type": "HorseRanch",
+      "position": {
+        "x": 8532,
+        "y": 8527
+      },
+      "description": {
+        "en": "<p>A horse ranch with stables, paddocks and plenty of hay.</p>",
+        "fr": "<p>Un ranch avec écuries, enclos et du foin à volonté.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "West Maple Country Club",
+        "fr": "Country club de West Maple"
+      },
+      "type": "HorseRanch",
+      "position": {
+        "x": 5726,
+        "y": 6509
+      },
+      "description": {
+        "en": "<p>Golf, cocktails and a huge equestrian ranch for those who were too rich for just one hobby.</p><p>The membership fees have been waived.</p>",
+        "fr": "<p>Golf, cocktails et un immense ranch équestre pour ceux qui étaient trop riches pour un seul loisir.</p><p>Les frais d'adhésion ont été supprimés.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Chapelmount Downs",
+        "fr": "Chapelmount Downs"
+      },
+      "type": "HorseRanch",
+      "position": {
+        "x": 12229,
+        "y": 2761
+      },
+      "description": {
+        "en": "<p>A horse racing track. All bets are off.</p>",
+        "fr": "<p>Un hippodrome. Les paris sont fermés. Définitivement.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Irvington Speedway",
+        "fr": "Circuit d'Irvington"
+      },
+      "type": "Race",
+      "position": {
+        "x": 928,
+        "y": 13044
+      },
+      "description": {
+        "en": "<p>A stock car racing track where engines used to roar every weekend. Today the crowd is still there, the noise of an engine still attracts it, and it still runs towards the action.</p>",
+        "fr": "<p>Un circuit de stock-car où les moteurs rugissaient chaque week-end. Aujourd'hui, le public est toujours là, le bruit d'un moteur l'attire toujours, et il court toujours vers l'action.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Fossoil Field",
+        "fr": "Fossoil Field"
+      },
+      "type": "Stadium",
+      "position": {
+        "x": 13023,
+        "y": 1577
+      },
+      "description": {
+        "en": "<p>A big stadium where thousands of fans used to cheer as one. Some of them never went home.</p>",
+        "fr": "<p>Un grand stade où des milliers de supporters vibraient à l'unisson. Certains ne sont jamais rentrés chez eux.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Iroquois Park",
+        "fr": "Parc Iroquois"
+      },
+      "type": "Park",
+      "position": {
+        "x": 13219,
+        "y": 2647
+      },
+      "description": {
+        "en": "<p>Louisville's huge green lung: trees, trails and picnic areas. A nice place for a walk, as long as you walk faster than the others.</p>",
+        "fr": "<p>L'immense poumon vert de Louisville : arbres, sentiers et aires de pique-nique. Idéal pour une promenade, tant qu'on marche plus vite que les autres promeneurs.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Coalfield",
+        "fr": "Coalfield"
+      },
+      "type": "Museum",
+      "position": {
+        "x": 3486,
+        "y": 8193
+      },
+      "description": {
+        "en": "<p>A fake cowboy town, half theme park, half museum: a living exhibition of the Wild West.</p><p>The actors are no longer paid, but they stayed in character. They are very convincing as the bad guys.</p>",
+        "fr": "<p>Un faux village de cow-boys, mi-parc d'attractions, mi-musée : une exposition vivante du Far West.</p><p>Les figurants ne sont plus payés, mais ils sont restés dans leur rôle. Ils sont très convaincants en méchants.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "PS Delilah",
+        "fr": "PS Delilah"
+      },
+      "type": "Boat",
+      "position": {
+        "x": 2048,
+        "y": 5687
+      },
+      "description": {
+        "en": "<p>A boat on the river: the only place in Kentucky where zombies cannot simply walk in. At least that was the plan.</p>",
+        "fr": "<p>Un bateau sur la rivière : le seul endroit du Kentucky où les zombies ne peuvent pas simplement entrer à pied. C'était le plan, en tout cas.</p>"
       },
       "custom-icon": false
     }
