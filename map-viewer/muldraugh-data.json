@@ -15,6 +15,38 @@
         "fr": "<p>La caserne de pompiers de Rosewood est un bâtiment emblématique de la ville, offrant des services essentiels pour la sécurité et la protection des citoyens.</p><p>Si le monde s'écroulait, ce serait l'endroit parfait où se réfugier.</p>"
       },
       "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Rosewood Police Department",
+        "fr": "Commissariat de Rosewood"
+      },
+      "type": "Police",
+      "position": {
+        "x": 8060,
+        "y": 11734
+      },
+      "description": {
+        "en": "",
+        "fr": ""
+      },
+      "custom-icon": false
+    },
+    {
+      "name": {
+        "en": "Knox Bank of Rosewood",
+        "fr": "Knox Bank de Rosewood"
+      },
+      "type": "Bank",
+      "position": {
+        "x": 8080,
+        "y": 11609
+      },
+      "description": {
+        "en": "",
+        "fr": ""
+      },
+      "custom-icon": false
     }
   ]
 }
