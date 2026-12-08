@@ -1,6 +1,7 @@
 {
   "pois": [
     {
+      "id": "muldraugh:rosewood-fire-department",
       "name": {
         "en": "Rosewood Fire Department",
         "fr": "Caserne de pompiers de Rosewood"
@@ -17,6 +18,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:rosewood-police-department",
       "name": {
         "en": "Rosewood Police Department",
         "fr": "Commissariat de Rosewood"
@@ -33,6 +35,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:knox-bank-of-rosewood",
       "name": {
         "en": "Knox Bank of Rosewood",
         "fr": "Knox Bank de Rosewood"
@@ -49,6 +52,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:kentucky-state-prison",
       "name": {
         "en": "Kentucky State Prison",
         "fr": "Prison d'État du Kentucky"
@@ -65,6 +69,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brandenburg-detention-center",
       "name": {
         "en": "Brandenburg Detention Center",
         "fr": "Centre de détention de Brandenburg"
@@ -81,6 +86,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-general-hospital",
       "name": {
         "en": "Louisville General Hospital",
         "fr": "Hôpital général de Louisville"
@@ -97,6 +103,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:st-peregrin-hospital",
       "name": {
         "en": "St. Peregrin Hospital",
         "fr": "Hôpital St. Peregrin"
@@ -113,6 +120,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sunderland-hills-sanatorium",
       "name": {
         "en": "Sunderland Hills Sanatorium",
         "fr": "Sanatorium de Sunderland Hills"
@@ -129,6 +137,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-state-university",
       "name": {
         "en": "Louisville State University",
         "fr": "Université d'État de Louisville"
@@ -145,6 +154,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:grand-ohio-mall",
       "name": {
         "en": "Grand Ohio Mall",
         "fr": "Grand Ohio Mall"
@@ -161,6 +171,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:crossroads-mall",
       "name": {
         "en": "Crossroads Mall",
         "fr": "Crossroads Mall"
@@ -177,6 +188,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:pondview-shopping-center",
       "name": {
         "en": "Pondview Shopping Center",
         "fr": "Centre commercial Pondview"
@@ -193,6 +205,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:cardinal-plaza",
       "name": {
         "en": "Cardinal Plaza",
         "fr": "Cardinal Plaza"
@@ -209,6 +222,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:havisham-hotel",
       "name": {
         "en": "Havisham Hotel",
         "fr": "Hôtel Havisham"
@@ -225,6 +239,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:st-michael-s-cathedral",
       "name": {
         "en": "St. Michael's Cathedral",
         "fr": "Cathédrale St. Michael"
@@ -241,6 +256,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-bruiser-factory",
       "name": {
         "en": "Louisville Bruiser Factory",
         "fr": "Usine Bruiser de Louisville"
@@ -257,6 +273,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-expo-center",
       "name": {
         "en": "Louisville Expo Center",
         "fr": "Parc des expositions de Louisville"
@@ -273,6 +290,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-international-airport",
       "name": {
         "en": "Louisville International Airport",
         "fr": "Aéroport international de Louisville"
@@ -289,6 +307,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-train-station",
       "name": {
         "en": "Louisville Train Station",
         "fr": "Gare de Louisville"
@@ -305,6 +324,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:trainyard",
       "name": {
         "en": "Trainyard",
         "fr": "Gare de triage"
@@ -321,6 +341,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bright-valley-trailer-park",
       "name": {
         "en": "Bright Valley Trailer Park",
         "fr": "Parc de caravanes Bright Valley"
@@ -337,6 +358,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:dixie-trailer-park",
       "name": {
         "en": "Dixie Trailer Park",
         "fr": "Parc de caravanes Dixie"
@@ -353,6 +375,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:scenic-grove-trailer-park",
       "name": {
         "en": "Scenic Grove Trailer Park",
         "fr": "Parc de caravanes Scenic Grove"
@@ -369,6 +392,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:camp-fitzgerald",
       "name": {
         "en": "Camp Fitzgerald",
         "fr": "Camp Fitzgerald"
@@ -385,6 +409,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:camp-arthur",
       "name": {
         "en": "Camp Arthur",
         "fr": "Camp Arthur"
@@ -401,6 +426,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:camp-camus",
       "name": {
         "en": "Camp Camus",
         "fr": "Camp Camus"
@@ -417,6 +443,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:knox-boundary-camp",
       "name": {
         "en": "Knox Boundary Camp",
         "fr": "Camp de la frontière de Knox"
@@ -433,6 +460,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:mccoy-s-logging",
       "name": {
         "en": "McCoy's Logging",
         "fr": "Exploitation forestière McCoy"
@@ -449,6 +477,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:meadshire-estate",
       "name": {
         "en": "Meadshire Estate",
         "fr": "Domaine de Meadshire"
@@ -465,6 +494,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:pony-roam-o",
       "name": {
         "en": "Pony Roam-O",
         "fr": "Pony Roam-O"
@@ -481,6 +511,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:west-maple-country-club",
       "name": {
         "en": "West Maple Country Club",
         "fr": "Country club de West Maple"
@@ -497,6 +528,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:chapelmount-downs",
       "name": {
         "en": "Chapelmount Downs",
         "fr": "Chapelmount Downs"
@@ -513,6 +545,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-speedway",
       "name": {
         "en": "Irvington Speedway",
         "fr": "Circuit d'Irvington"
@@ -529,6 +562,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:fossoil-field",
       "name": {
         "en": "Fossoil Field",
         "fr": "Fossoil Field"
@@ -545,6 +579,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:iroquois-park",
       "name": {
         "en": "Iroquois Park",
         "fr": "Parc Iroquois"
@@ -561,6 +596,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:coalfield",
       "name": {
         "en": "Coalfield",
         "fr": "Coalfield"
@@ -577,6 +613,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ps-delilah",
       "name": {
         "en": "PS Delilah",
         "fr": "PS Delilah"
@@ -593,6 +630,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:muldraugh-police-department",
       "name": {
         "en": "Muldraugh Police Department",
         "fr": "Commissariat de Muldraugh"
@@ -609,6 +647,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:cortman-medical",
       "name": {
         "en": "Cortman Medical",
         "fr": "Cortman Medical"
@@ -625,6 +664,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:holy-grace-church",
       "name": {
         "en": "Holy Grace Church",
         "fr": "Église Holy Grace"
@@ -641,6 +681,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:first-baptist-chapel",
       "name": {
         "en": "First Baptist Chapel",
         "fr": "Chapelle baptiste"
@@ -657,6 +698,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:muldraugh-elementary",
       "name": {
         "en": "Muldraugh Elementary",
         "fr": "École primaire de Muldraugh"
@@ -673,6 +715,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:adult-education-center",
       "name": {
         "en": "Adult Education Center",
         "fr": "Centre de formation pour adultes"
@@ -689,6 +732,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:old-muldraugh-train-station",
       "name": {
         "en": "Old Muldraugh Train Station",
         "fr": "Ancienne gare de Muldraugh"
@@ -705,6 +749,7 @@
       "custom-icon": "TrainStation"
     },
     {
+      "id": "muldraugh:short-circuit-electronic-store-repair",
       "name": {
         "en": "Short Circuit Electronic Store & Repair",
         "fr": "Short Circuit Electronic Store & Repair"
@@ -721,6 +766,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:smokey-s-saloon-restaurant",
       "name": {
         "en": "Smokey's Saloon & Restaurant",
         "fr": "Smokey's Saloon & Restaurant"
@@ -737,6 +783,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-rusty-rifle",
       "name": {
         "en": "The Rusty Rifle",
         "fr": "The Rusty Rifle"
@@ -753,6 +800,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:henry-s-restaurant",
       "name": {
         "en": "Henry's Restaurant",
         "fr": "Henry's Restaurant"
@@ -769,6 +817,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sunstar-motel",
       "name": {
         "en": "Sunstar Motel",
         "fr": "Sunstar Motel"
@@ -785,6 +834,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:waites-motel",
       "name": {
         "en": "Waites Motel",
         "fr": "Waites Motel"
@@ -801,6 +851,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:mccoy-estate",
       "name": {
         "en": "McCoy Estate",
         "fr": "Domaine McCoy"
@@ -817,6 +868,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:abandoned-settlement",
       "name": {
         "en": "Abandoned Settlement",
         "fr": "Hameau abandonné"
@@ -833,6 +885,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bert-s-garage",
       "name": {
         "en": "Bert's Garage",
         "fr": "Bert's Garage"
@@ -849,6 +902,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:cyber-cafe",
       "name": {
         "en": "Cyber Café",
         "fr": "Cybercafé"
@@ -865,6 +919,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:west-point-town-hall",
       "name": {
         "en": "West Point Town Hall",
         "fr": "Mairie de West Point"
@@ -881,6 +936,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:stendo-s-firearms-emporium",
       "name": {
         "en": "Stendo's Firearms Emporium",
         "fr": "Stendo's Firearms Emporium"
@@ -897,6 +953,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:worms-hooks",
       "name": {
         "en": "Worms & Hooks",
         "fr": "Worms & Hooks"
@@ -913,6 +970,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-free-thinkers-society",
       "name": {
         "en": "The Free Thinkers Society",
         "fr": "The Free Thinkers Society"
@@ -929,6 +987,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:tradewinds-forge",
       "name": {
         "en": "Tradewinds Forge",
         "fr": "Tradewinds Forge"
@@ -945,6 +1004,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:moores-mechanic",
       "name": {
         "en": "Moores Mechanic",
         "fr": "Moores Mechanic"
@@ -961,6 +1021,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ben-s-cabin",
       "name": {
         "en": "Ben's Cabin",
         "fr": "Cabane de Ben"
@@ -977,6 +1038,7 @@
       "custom-icon": "Camping"
     },
     {
+      "id": "muldraugh:scout-lodge",
       "name": {
         "en": "Scout Lodge",
         "fr": "Chalet scout"
@@ -993,6 +1055,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:prewitt-hotel",
       "name": {
         "en": "Prewitt Hotel",
         "fr": "Prewitt Hotel"
@@ -1009,6 +1072,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:diner-in-the-woods",
       "name": {
         "en": "Diner in the Woods",
         "fr": "Diner in the Woods"
@@ -1025,6 +1089,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-drake",
       "name": {
         "en": "The Drake",
         "fr": "The Drake"
@@ -1041,6 +1106,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:twiggy-s",
       "name": {
         "en": "Twiggy's",
         "fr": "Twiggy's"
@@ -1057,6 +1123,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:high-wire",
       "name": {
         "en": "High Wire",
         "fr": "High Wire"
@@ -1073,6 +1140,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:west-point-train-station",
       "name": {
         "en": "West Point Train Station",
         "fr": "Gare de West Point"
@@ -1089,6 +1157,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:west-point-fire-department",
       "name": {
         "en": "West Point Fire Department",
         "fr": "Caserne de pompiers de West Point"
@@ -1105,6 +1174,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:west-point-police-station",
       "name": {
         "en": "West Point Police Station",
         "fr": "Poste de police de West Point"
@@ -1121,6 +1191,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:m-legal-mcwee-personal-injury-lawyer",
       "name": {
         "en": "M Legal McWee - Personal Injury Lawyer",
         "fr": "M Legal McWee - Avocat en préjudice corporel"
@@ -1137,6 +1208,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:west-point-diy",
       "name": {
         "en": "West Point DIY",
         "fr": "West Point DIY"
@@ -1153,6 +1225,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:west-point-camping-grounds",
       "name": {
         "en": "West Point Camping Grounds",
         "fr": "Terrain de camping de West Point"
@@ -1169,6 +1242,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riverside-lighthouse",
       "name": {
         "en": "Riverside Lighthouse",
         "fr": "Phare de Riverside"
@@ -1185,6 +1259,7 @@
       "custom-icon": "Boat"
     },
     {
+      "id": "muldraugh:united-states-river-patrol",
       "name": {
         "en": "United States River Patrol",
         "fr": "Patrouille fluviale des États-Unis"
@@ -1201,6 +1276,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riverside-police-station",
       "name": {
         "en": "Riverside Police Station",
         "fr": "Poste de police de Riverside"
@@ -1217,6 +1293,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riverside-fire-department",
       "name": {
         "en": "Riverside Fire Department",
         "fr": "Caserne de pompiers de Riverside"
@@ -1233,6 +1310,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riverside-ranger-station",
       "name": {
         "en": "Riverside Ranger Station",
         "fr": "Poste des gardes forestiers de Riverside"
@@ -1249,6 +1327,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:harbormaster-wharfinger-s-office",
       "name": {
         "en": "Harbormaster Wharfinger's Office",
         "fr": "Capitainerie de Riverside"
@@ -1265,6 +1344,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ferry-ticket-office",
       "name": {
         "en": "Ferry Ticket Office",
         "fr": "Billetterie du ferry"
@@ -1281,6 +1361,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riverwood-boat-club",
       "name": {
         "en": "Riverwood Boat Club",
         "fr": "Riverwood Boat Club"
@@ -1297,6 +1378,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:c-g-e-corp",
       "name": {
         "en": "C.G.E. Corp",
         "fr": "C.G.E. Corp"
@@ -1313,6 +1395,7 @@
       "custom-icon": "Factory"
     },
     {
+      "id": "muldraugh:lectromax-manufacturing",
       "name": {
         "en": "Lectromax Manufacturing",
         "fr": "Lectromax Manufacturing"
@@ -1329,6 +1412,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riverside-scrap-inc-used-auto-parts",
       "name": {
         "en": "Riverside Scrap Inc. Used Auto Parts",
         "fr": "Riverside Scrap Inc. Used Auto Parts"
@@ -1345,6 +1429,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:baurzhan-s-den-auto-shop-inc",
       "name": {
         "en": "Baurzhan's Den Auto Shop Inc.",
         "fr": "Baurzhan's Den Auto Shop Inc."
@@ -1361,6 +1446,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:griffin-s-blacksmith-shop",
       "name": {
         "en": "Griffin's Blacksmith Shop",
         "fr": "Forge de Griffin"
@@ -1377,6 +1463,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:rovert-s-farm",
       "name": {
         "en": "Rovert's Farm",
         "fr": "Ferme de Rovert"
@@ -1393,6 +1480,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-bass-family-camping-store",
       "name": {
         "en": "The Bass Family Camping Store",
         "fr": "The Bass Family Camping Store"
@@ -1409,6 +1497,7 @@
       "custom-icon": "Camping"
     },
     {
+      "id": "muldraugh:beef-roundup",
       "name": {
         "en": "Beef Roundup",
         "fr": "Beef Roundup"
@@ -1425,6 +1514,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:harbor-steakhouse",
       "name": {
         "en": "Harbor Steakhouse",
         "fr": "Harbor Steakhouse"
@@ -1441,6 +1531,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:game-zone",
       "name": {
         "en": "Game Zone",
         "fr": "Game Zone"
@@ -1457,6 +1548,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:body-chisel-gym-fitness",
       "name": {
         "en": "Body Chisel Gym & Fitness",
         "fr": "Body Chisel Gym & Fitness"
@@ -1473,6 +1565,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:theatre-felix",
       "name": {
         "en": "Theatre Felix",
         "fr": "Théâtre Felix"
@@ -1489,6 +1582,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sweet-pea-restaurant",
       "name": {
         "en": "Sweet Pea Restaurant",
         "fr": "Sweet Pea Restaurant"
@@ -1505,6 +1599,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riparian-entertainment",
       "name": {
         "en": "Riparian Entertainment",
         "fr": "Riparian Entertainment"
@@ -1521,6 +1616,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:le-relais-restaurant",
       "name": {
         "en": "Le Relais Restaurant",
         "fr": "Restaurant Le Relais"
@@ -1537,6 +1633,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riverside-meadows-community-function-room",
       "name": {
         "en": "Riverside Meadows Community Function Room",
         "fr": "Salle communale de Riverside Meadows"
@@ -1553,6 +1650,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riverside-s-finest-motel",
       "name": {
         "en": "Riverside's Finest Motel",
         "fr": "Riverside's Finest Motel"
@@ -1569,11 +1667,12 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riverside-suites",
       "name": {
         "en": "Riverside Suites",
         "fr": "Riverside Suites"
       },
-      "type": "Motel",
+      "type": "Hotel",
       "position": {
         "x": 6234,
         "y": 5226
@@ -1585,6 +1684,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:children-s-medical-center",
       "name": {
         "en": "Children's Medical Center",
         "fr": "Centre médical pour enfants"
@@ -1601,6 +1701,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:back-to-the-nurture-chiropractic-services",
       "name": {
         "en": "Back To The Nurture Chiropractic Services",
         "fr": "Back To The Nurture Chiropractic Services"
@@ -1617,6 +1718,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:mexx-imum-records-music",
       "name": {
         "en": "Mexx-Imum Records Music",
         "fr": "Mexx-Imum Records Music"
@@ -1633,6 +1735,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:candy-land",
       "name": {
         "en": "Candy Land",
         "fr": "Candy Land"
@@ -1649,6 +1752,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:riverside-school",
       "name": {
         "en": "Riverside School",
         "fr": "École de Riverside"
@@ -1665,6 +1769,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:public-restroom",
       "name": {
         "en": "Public Restroom",
         "fr": "Toilettes publiques"
@@ -1681,6 +1786,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:kentucky-court-of-justice",
       "name": {
         "en": "Kentucky Court of Justice",
         "fr": "Cour de justice du Kentucky"
@@ -1697,6 +1803,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:rosewood-funeral-chapel",
       "name": {
         "en": "Rosewood Funeral Chapel",
         "fr": "Chapelle funéraire de Rosewood"
@@ -1713,6 +1820,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:military-research-facility",
       "name": {
         "en": "Military Research Facility",
         "fr": "Centre de recherche militaire"
@@ -1729,6 +1837,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:rosewood-elementary-school",
       "name": {
         "en": "Rosewood Elementary School",
         "fr": "École primaire de Rosewood"
@@ -1745,6 +1854,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:rosewood-senior-living",
       "name": {
         "en": "Rosewood Senior Living",
         "fr": "Résidence pour seniors de Rosewood"
@@ -1761,6 +1871,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:rosewood-community-center",
       "name": {
         "en": "Rosewood Community Center",
         "fr": "Centre communautaire de Rosewood"
@@ -1777,6 +1888,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bulletin-county-veterans-services",
       "name": {
         "en": "Bulletin County Veterans Services",
         "fr": "Bulletin County Veterans Services"
@@ -1793,6 +1905,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:j-quire-s-music-school",
       "name": {
         "en": "J. Quire's Music School",
         "fr": "École de musique J. Quire"
@@ -1809,6 +1922,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:waltz-in-dance-school",
       "name": {
         "en": "Waltz In Dance School",
         "fr": "École de danse Waltz In"
@@ -1825,6 +1939,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:marple-christie-legal-services",
       "name": {
         "en": "Marple & Christie Legal Services",
         "fr": "Marple & Christie Legal Services"
@@ -1841,6 +1956,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bail-bonds",
       "name": {
         "en": "Bail Bonds",
         "fr": "Agent de caution"
@@ -1857,6 +1973,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:little-gas-stop",
       "name": {
         "en": "Little Gas Stop",
         "fr": "Little Gas Stop"
@@ -1873,6 +1990,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bouquets-by-tinka",
       "name": {
         "en": "Bouquets by Tinka",
         "fr": "Bouquets by Tinka"
@@ -1889,6 +2007,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bolt-claim",
       "name": {
         "en": "Bolt Claim",
         "fr": "Bolt Claim"
@@ -1905,6 +2024,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:seams-possible",
       "name": {
         "en": "\"Seams\" Possible!",
         "fr": "\"Seams\" Possible!"
@@ -1921,6 +2041,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:melo-s-records",
       "name": {
         "en": "Melo's Records",
         "fr": "Melo's Records"
@@ -1937,6 +2058,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:jenny-s-table",
       "name": {
         "en": "Jenny's Table",
         "fr": "Jenny's Table"
@@ -1953,6 +2075,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:rosewood-country-buffet",
       "name": {
         "en": "Rosewood Country Buffet",
         "fr": "Rosewood Country Buffet"
@@ -1969,6 +2092,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bright-flag-inn",
       "name": {
         "en": "Bright Flag Inn",
         "fr": "Bright Flag Inn"
@@ -1985,6 +2109,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:old-prisonroad-bar",
       "name": {
         "en": "Old Prisonroad Bar",
         "fr": "Old Prisonroad Bar"
@@ -2001,6 +2126,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:onyx-drive-in-theater",
       "name": {
         "en": "Onyx Drive-In Theater",
         "fr": "Ciné-parc Onyx"
@@ -2017,6 +2143,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:woodrose-diner",
       "name": {
         "en": "Woodrose Diner",
         "fr": "Woodrose Diner"
@@ -2033,6 +2160,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:short-rest-motel",
       "name": {
         "en": "Short Rest Motel",
         "fr": "Short Rest Motel"
@@ -2049,6 +2177,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:field-s-motel",
       "name": {
         "en": "Field's Motel",
         "fr": "Field's Motel"
@@ -2065,6 +2194,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:rosewood-medical",
       "name": {
         "en": "Rosewood Medical",
         "fr": "Rosewood Medical"
@@ -2081,6 +2211,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:march-ridge-community-center",
       "name": {
         "en": "March Ridge Community Center",
         "fr": "Centre communautaire de March Ridge"
@@ -2097,6 +2228,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:march-ridge-school",
       "name": {
         "en": "March Ridge School",
         "fr": "École de March Ridge"
@@ -2113,6 +2245,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:cold-war-bunker",
       "name": {
         "en": "Cold War Bunker",
         "fr": "Bunker de la guerre froide"
@@ -2129,9 +2262,10 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:star-e-plex-march-ridge",
       "name": {
-        "en": "StarEPlex March Ridge",
-        "fr": "StarEPlex March Ridge"
+        "en": "Star-E-Plex March Ridge",
+        "fr": "Star-E-Plex March Ridge"
       },
       "type": "Theater",
       "position": {
@@ -2145,6 +2279,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:march-ridge-family-medical-center",
       "name": {
         "en": "March Ridge Family Medical Center",
         "fr": "Centre médical familial de March Ridge"
@@ -2161,6 +2296,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:big-al-s-general-store",
       "name": {
         "en": "Big Al's General Store",
         "fr": "Big Al's General Store"
@@ -2177,6 +2313,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:nolan-s-used-cars",
       "name": {
         "en": "Nolan's Used Cars",
         "fr": "Nolan's Used Cars"
@@ -2193,6 +2330,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:pole-position",
       "name": {
         "en": "Pole Position",
         "fr": "Pole Position"
@@ -2209,6 +2347,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:valley-station-soup-kitchen",
       "name": {
         "en": "Valley Station Soup Kitchen",
         "fr": "Soupe populaire de Valley Station"
@@ -2225,6 +2364,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-straight-shooter",
       "name": {
         "en": "The Straight Shooter",
         "fr": "The Straight Shooter"
@@ -2241,6 +2381,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:knob-creek-hunting-lodge",
       "name": {
         "en": "Knob Creek Hunting Lodge",
         "fr": "Pavillon de chasse de Knob Creek"
@@ -2257,6 +2398,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:valley-station-shooting-range",
       "name": {
         "en": "Valley Station Shooting Range",
         "fr": "Stand de tir de Valley Station"
@@ -2273,9 +2415,10 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:star-e-plex-valley-station",
       "name": {
-        "en": "StarEPlex Valley Station",
-        "fr": "StarEPlex Valley Station"
+        "en": "Star-E-Plex Valley Station",
+        "fr": "Star-E-Plex Valley Station"
       },
       "type": "Theater",
       "position": {
@@ -2289,6 +2432,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:valley-station-drag-strip",
       "name": {
         "en": "Valley Station Drag Strip",
         "fr": "Piste de dragster de Valley Station"
@@ -2305,6 +2449,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:guns-a-blazinn",
       "name": {
         "en": "Guns-a-BlazInn",
         "fr": "Guns-a-BlazInn"
@@ -2321,6 +2466,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:eternal-light-chapel",
       "name": {
         "en": "Eternal Light Chapel",
         "fr": "Chapelle de la Lumière éternelle"
@@ -2337,6 +2483,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sacred-flame-church",
       "name": {
         "en": "Sacred Flame Church",
         "fr": "Église de la Flamme sacrée"
@@ -2353,6 +2500,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:j-tinsley-elementary-school",
       "name": {
         "en": "J. Tinsley Elementary School",
         "fr": "École primaire J. Tinsley"
@@ -2369,6 +2517,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:fun-2-3-childcare",
       "name": {
         "en": "Fun-2-3 Childcare",
         "fr": "Garderie Fun-2-3"
@@ -2385,6 +2534,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:club-pamplemousse-de-la-croix",
       "name": {
         "en": "Club Pamplemousse de la Croix",
         "fr": "Club Pamplemousse de la Croix"
@@ -2401,6 +2551,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-velvet-tassel",
       "name": {
         "en": "The Velvet Tassel",
         "fr": "The Velvet Tassel"
@@ -2417,6 +2568,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-hardy-har-bar",
       "name": {
         "en": "The Hardy Har Bar",
         "fr": "The Hardy Har Bar"
@@ -2433,6 +2585,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:golden-dragon-buffet",
       "name": {
         "en": "Golden Dragon Buffet",
         "fr": "Golden Dragon Buffet"
@@ -2449,6 +2602,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:chief-steakhouse-and-bar",
       "name": {
         "en": "Chief Steakhouse and Bar",
         "fr": "Chief Steakhouse and Bar"
@@ -2465,6 +2619,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:maison-du-boeuf",
       "name": {
         "en": "Maison du Boeuf",
         "fr": "Maison du Bœuf"
@@ -2481,6 +2636,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:spiffo-s-hq",
       "name": {
         "en": "Spiffo's HQ",
         "fr": "Siège de Spiffo's"
@@ -2497,6 +2653,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-sea-shanty",
       "name": {
         "en": "The Sea Shanty",
         "fr": "The Sea Shanty"
@@ -2513,6 +2670,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-wooden-stein",
       "name": {
         "en": "The Wooden Stein",
         "fr": "The Wooden Stein"
@@ -2529,6 +2687,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-black-saddle",
       "name": {
         "en": "The Black Saddle",
         "fr": "The Black Saddle"
@@ -2545,6 +2704,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-blue-fox",
       "name": {
         "en": "The Blue Fox",
         "fr": "The Blue Fox"
@@ -2561,6 +2721,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-slugger",
       "name": {
         "en": "The Slugger",
         "fr": "The Slugger"
@@ -2577,6 +2738,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:tomcat-tavern",
       "name": {
         "en": "Tomcat Tavern",
         "fr": "Tomcat Tavern"
@@ -2593,6 +2755,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:eluee-arena",
       "name": {
         "en": "Eluee Arena",
         "fr": "Eluee Arena"
@@ -2609,6 +2772,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:art-gallery-of-louisville",
       "name": {
         "en": "Art Gallery of Louisville",
         "fr": "Galerie d'art de Louisville"
@@ -2625,6 +2789,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:romero-center-for-the-performing-arts",
       "name": {
         "en": "Romero Center for the Performing Arts",
         "fr": "Centre Romero des arts du spectacle"
@@ -2641,6 +2806,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:star-e-plex-louisville",
       "name": {
         "en": "Star-E-Plex Louisville",
         "fr": "Star-E-Plex Louisville"
@@ -2657,6 +2823,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:eden-s-oasis",
       "name": {
         "en": "Eden's Oasis",
         "fr": "Eden's Oasis"
@@ -2673,6 +2840,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:fun-xtreme",
       "name": {
         "en": "Fun Xtreme",
         "fr": "Fun Xtreme"
@@ -2689,6 +2857,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:nite-glo",
       "name": {
         "en": "Nite Glo",
         "fr": "Nite Glo"
@@ -2705,6 +2874,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:juke-box-bowling",
       "name": {
         "en": "Juke Box Bowling",
         "fr": "Juke Box Bowling"
@@ -2721,6 +2891,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:roxy-s-roller-rink",
       "name": {
         "en": "Roxy's Roller Rink",
         "fr": "Roxy's Roller Rink"
@@ -2737,6 +2908,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-boat-club",
       "name": {
         "en": "Louisville Boat Club",
         "fr": "Louisville Boat Club"
@@ -2753,6 +2925,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:red-brick-restaurant",
       "name": {
         "en": "Red Brick Restaurant",
         "fr": "Red Brick Restaurant"
@@ -2769,6 +2942,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:fryer-tooks-fish-n-chips",
       "name": {
         "en": "Fryer Tooks Fish N Chips",
         "fr": "Fryer Tooks Fish N Chips"
@@ -2785,6 +2959,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:dogs-a-flamin",
       "name": {
         "en": "Dogs A-Flamin'",
         "fr": "Dogs A-Flamin'"
@@ -2801,6 +2976,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:cafe-d-eris",
       "name": {
         "en": "Cafe d'Eris",
         "fr": "Café d'Éris"
@@ -2817,6 +2993,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ol-scratch",
       "name": {
         "en": "Ol' Scratch",
         "fr": "Ol' Scratch"
@@ -2833,6 +3010,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:deep-fried-heaven",
       "name": {
         "en": "Deep Fried Heaven",
         "fr": "Deep Fried Heaven"
@@ -2849,6 +3027,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:tita-maria-s-cantina",
       "name": {
         "en": "Tita Maria's Cantina",
         "fr": "Tita Maria's Cantina"
@@ -2865,6 +3044,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:blue-plate-diner",
       "name": {
         "en": "Blue Plate Diner",
         "fr": "Blue Plate Diner"
@@ -2881,6 +3061,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:al-s-ale-and-all",
       "name": {
         "en": "Al's Ale and All",
         "fr": "Al's Ale and All"
@@ -2897,6 +3078,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ice-ice-tasty",
       "name": {
         "en": "Ice Ice Tasty",
         "fr": "Ice Ice Tasty"
@@ -2913,6 +3095,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-orange-anchor",
       "name": {
         "en": "The Orange Anchor",
         "fr": "The Orange Anchor"
@@ -2929,6 +3112,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:black-liquorice",
       "name": {
         "en": "Black Liquorice",
         "fr": "Black Liquorice"
@@ -2945,6 +3129,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-music-festival",
       "name": {
         "en": "Louisville Music Festival",
         "fr": "Festival de musique de Louisville"
@@ -2961,6 +3146,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-wandering-sashimi",
       "name": {
         "en": "The Wandering Sashimi",
         "fr": "The Wandering Sashimi"
@@ -2977,6 +3163,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:zlatko-s",
       "name": {
         "en": "Zlatko's",
         "fr": "Zlatko's"
@@ -2993,6 +3180,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:blue-moo-steak",
       "name": {
         "en": "Blue Moo Steak",
         "fr": "Blue Moo Steak"
@@ -3009,11 +3197,12 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:first-train-inn",
       "name": {
         "en": "First Train Inn",
         "fr": "First Train Inn"
       },
-      "type": "Motel",
+      "type": "Hotel",
       "position": {
         "x": 12618,
         "y": 2353
@@ -3025,27 +3214,29 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:red-owl-inn",
       "name": {
         "en": "Red Owl Inn",
         "fr": "Red Owl Inn"
       },
-      "type": "Motel",
+      "type": "Hotel",
       "position": {
         "x": 12348,
         "y": 1255
       },
       "description": {
-        "en": "<p>A cheap motel for night owls. The red is not from the paint.</p>",
-        "fr": "<p>Un motel bon marché pour les oiseaux de nuit. Le rouge ne vient pas de la peinture.</p>"
+        "en": "<p>A cheap inn for night owls. The red is not from the paint.</p>",
+        "fr": "<p>Une auberge bon marché pour les oiseaux de nuit. Le rouge ne vient pas de la peinture.</p>"
       },
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sleep-eazzze-inn",
       "name": {
         "en": "Sleep Eazzze Inn",
         "fr": "Sleep Eazzze Inn"
       },
-      "type": "Motel",
+      "type": "Hotel",
       "position": {
         "x": 12483,
         "y": 1482
@@ -3057,6 +3248,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:econo-rooms",
       "name": {
         "en": "Econo Rooms",
         "fr": "Econo Rooms"
@@ -3073,6 +3265,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:med-u-well",
       "name": {
         "en": "Med U Well",
         "fr": "Med U Well"
@@ -3089,6 +3282,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-animal-hospital",
       "name": {
         "en": "Louisville Animal Hospital",
         "fr": "Clinique vétérinaire de Louisville"
@@ -3105,6 +3299,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:shady-oaks-nursing-home",
       "name": {
         "en": "Shady Oaks Nursing Home",
         "fr": "Maison de retraite Shady Oaks"
@@ -3121,6 +3316,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:la-vie-en-gastronomie",
       "name": {
         "en": "La Vie En Gastronomie",
         "fr": "La Vie En Gastronomie"
@@ -3137,6 +3333,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-plump-cornucopia",
       "name": {
         "en": "The Plump Cornucopia",
         "fr": "The Plump Cornucopia"
@@ -3153,6 +3350,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:upscale-mobility-auto-dealership",
       "name": {
         "en": "Upscale Mobility Auto Dealership",
         "fr": "Upscale Mobility Auto Dealership"
@@ -3169,6 +3367,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:jimmy-s-pre-owned-cars",
       "name": {
         "en": "Jimmy's Pre-owned Cars",
         "fr": "Jimmy's Pre-owned Cars"
@@ -3185,6 +3384,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bernard-s-book-emporium",
       "name": {
         "en": "Bernard's Book Emporium",
         "fr": "Bernard's Book Emporium"
@@ -3201,6 +3401,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-exquisite-pearl",
       "name": {
         "en": "The Exquisite Pearl",
         "fr": "The Exquisite Pearl"
@@ -3217,6 +3418,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:phil-s-fine-and-fair-pawn-shop",
       "name": {
         "en": "Phil's Fine and Fair Pawn Shop",
         "fr": "Phil's Fine and Fair Pawn Shop"
@@ -3233,6 +3435,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:pawn-hop",
       "name": {
         "en": "Pawn $$$hop",
         "fr": "Pawn $$$hop"
@@ -3249,6 +3452,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sucrafruit-circus",
       "name": {
         "en": "Sucrafruit Circus",
         "fr": "Sucrafruit Circus"
@@ -3265,6 +3469,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:thumbs-of-green",
       "name": {
         "en": "Thumbs of Green",
         "fr": "Thumbs of Green"
@@ -3281,6 +3486,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:from-the-dugout",
       "name": {
         "en": "From the Dugout",
         "fr": "From the Dugout"
@@ -3297,6 +3503,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sasha-sashay",
       "name": {
         "en": "Sasha Sashay",
         "fr": "Sasha Sashay"
@@ -3313,6 +3520,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:yuri-design",
       "name": {
         "en": "Yuri Design",
         "fr": "Yuri Design"
@@ -3329,6 +3537,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:maps-unlimited",
       "name": {
         "en": "Maps Unlimited",
         "fr": "Maps Unlimited"
@@ -3345,6 +3554,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ready-prep-army-issue-surplus",
       "name": {
         "en": "Ready Prep Army Issue Surplus",
         "fr": "Ready Prep Army Issue Surplus"
@@ -3361,6 +3571,7 @@
       "custom-icon": "Military"
     },
     {
+      "id": "muldraugh:south-louisville-mall",
       "name": {
         "en": "South Louisville Mall",
         "fr": "Centre commercial de South Louisville"
@@ -3377,6 +3588,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:a-a-ron-hunting-supply",
       "name": {
         "en": "A.A. Ron Hunting Supply",
         "fr": "A.A. Ron Hunting Supply"
@@ -3393,6 +3605,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:candytown-usa",
       "name": {
         "en": "CandyTown, USA",
         "fr": "CandyTown, USA"
@@ -3409,6 +3622,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:scenic-mile-car-dealership",
       "name": {
         "en": "Scenic Mile Car Dealership",
         "fr": "Scenic Mile Car Dealership"
@@ -3425,6 +3639,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:kegsplosion",
       "name": {
         "en": "Kegsplosion",
         "fr": "Kegsplosion"
@@ -3441,6 +3656,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sammie-s",
       "name": {
         "en": "Sammie's",
         "fr": "Sammie's"
@@ -3457,6 +3673,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:noteworthy",
       "name": {
         "en": "Noteworthy",
         "fr": "Noteworthy"
@@ -3473,6 +3690,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ink-r-alley",
       "name": {
         "en": "Ink R Alley",
         "fr": "Ink R Alley"
@@ -3489,6 +3707,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:better-bed-than-dead",
       "name": {
         "en": "Better Bed Than Dead",
         "fr": "Better Bed Than Dead"
@@ -3505,6 +3724,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:olympia-department-store",
       "name": {
         "en": "Olympia Department Store",
         "fr": "Grand magasin Olympia"
@@ -3521,6 +3741,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:stars-stripes",
       "name": {
         "en": "Stars & Stripes",
         "fr": "Stars & Stripes"
@@ -3537,6 +3758,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-courthouse",
       "name": {
         "en": "Louisville Courthouse",
         "fr": "Palais de justice de Louisville"
@@ -3553,6 +3775,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-city-hall",
       "name": {
         "en": "Louisville City Hall",
         "fr": "Hôtel de ville de Louisville"
@@ -3569,6 +3792,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:county-clerk-and-records",
       "name": {
         "en": "County Clerk and Records",
         "fr": "Greffe et archives du comté"
@@ -3585,6 +3809,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sunset-pines-funeral-home",
       "name": {
         "en": "Sunset Pines Funeral Home",
         "fr": "Pompes funèbres Sunset Pines"
@@ -3601,6 +3826,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brooks-public-library-of-louisville",
       "name": {
         "en": "Brooks Public Library of Louisville",
         "fr": "Bibliothèque publique Brooks de Louisville"
@@ -3617,6 +3843,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-fire-station",
       "name": {
         "en": "Louisville Fire Station",
         "fr": "Caserne de pompiers de Louisville"
@@ -3633,6 +3860,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:large-fire-station",
       "name": {
         "en": "Large Fire Station",
         "fr": "Grande caserne de pompiers"
@@ -3649,6 +3877,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-police-department-and-detention-services",
       "name": {
         "en": "Louisville Police Department and Detention Services",
         "fr": "Police de Louisville et centre de détention"
@@ -3665,6 +3894,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-prison",
       "name": {
         "en": "Louisville Prison",
         "fr": "Prison de Louisville"
@@ -3681,6 +3911,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bluegrass-state-high-school",
       "name": {
         "en": "Bluegrass State High School",
         "fr": "Lycée Bluegrass State"
@@ -3697,6 +3928,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:central-louisville-community-center",
       "name": {
         "en": "Central Louisville Community Center",
         "fr": "Centre communautaire de Louisville"
@@ -3713,6 +3945,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:church-of-the-risen-christ",
       "name": {
         "en": "Church of the Risen Christ",
         "fr": "Église du Christ ressuscité"
@@ -3729,6 +3962,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:repurposed-military-building",
       "name": {
         "en": "Repurposed Military Building",
         "fr": "Bâtiment réquisitionné par l'armée"
@@ -3745,6 +3979,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-animal-shelter",
       "name": {
         "en": "Louisville Animal Shelter",
         "fr": "Refuge animalier de Louisville"
@@ -3761,6 +3996,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:gigamart-hq",
       "name": {
         "en": "GigaMart HQ",
         "fr": "Siège de GigaMart"
@@ -3777,6 +4013,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:jays-chicken-hq",
       "name": {
         "en": "Jays Chicken HQ",
         "fr": "Siège de Jay's Chicken"
@@ -3793,6 +4030,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:knox-pack-kitchens-hq",
       "name": {
         "en": "Knox Pack Kitchens HQ",
         "fr": "Siège de Knox Pack Kitchens"
@@ -3809,6 +4047,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:fossoil-hq",
       "name": {
         "en": "Fossoil HQ",
         "fr": "Siège de Fossoil"
@@ -3825,6 +4064,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:gas-2-go-hq",
       "name": {
         "en": "Gas 2 Go HQ",
         "fr": "Siège de Gas 2 Go"
@@ -3841,6 +4081,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:keep-afloat-debt-consolidation",
       "name": {
         "en": "Keep Afloat Debt Consolidation",
         "fr": "Keep Afloat Debt Consolidation"
@@ -3857,6 +4098,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:raney-daye-investment-firm",
       "name": {
         "en": "Raney & Daye Investment Firm",
         "fr": "Raney & Daye Investment Firm"
@@ -3873,6 +4115,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:topcrown-plaza",
       "name": {
         "en": "Topcrown Plaza",
         "fr": "Topcrown Plaza"
@@ -3889,6 +4132,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sky-blue-banking",
       "name": {
         "en": "Sky Blue Banking",
         "fr": "Sky Blue Banking"
@@ -3905,6 +4149,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:finnegan-research-group",
       "name": {
         "en": "Finnegan Research Group",
         "fr": "Finnegan Research Group"
@@ -3921,6 +4166,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:commander-publishing-inc",
       "name": {
         "en": "Commander Publishing Inc",
         "fr": "Commander Publishing Inc"
@@ -3937,6 +4183,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ameriglobe-communications",
       "name": {
         "en": "Ameriglobe Communications",
         "fr": "Ameriglobe Communications"
@@ -3953,6 +4200,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:turbo",
       "name": {
         "en": "TURBO",
         "fr": "TURBO"
@@ -3969,6 +4217,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:lbmw-network",
       "name": {
         "en": "LBMW Network",
         "fr": "LBMW Network"
@@ -3985,6 +4234,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:lbmw-kentucky-radio",
       "name": {
         "en": "LBMW - Kentucky Radio",
         "fr": "LBMW - Kentucky Radio"
@@ -4001,6 +4251,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:triple-n",
       "name": {
         "en": "Triple-N",
         "fr": "Triple-N"
@@ -4017,6 +4268,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:knoxtalk-radio",
       "name": {
         "en": "KnoxTalk Radio",
         "fr": "KnoxTalk Radio"
@@ -4033,6 +4285,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-kentucky-herald",
       "name": {
         "en": "The Kentucky Herald",
         "fr": "The Kentucky Herald"
@@ -4049,6 +4302,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:canto-records",
       "name": {
         "en": "Canto Records",
         "fr": "Canto Records"
@@ -4065,6 +4319,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:family-funzone",
       "name": {
         "en": "Family Funzone",
         "fr": "Family Funzone"
@@ -4081,6 +4336,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sure-fitness-and-boxing-club",
       "name": {
         "en": "Sure Fitness and Boxing Club",
         "fr": "Sure Fitness and Boxing Club"
@@ -4097,6 +4353,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-real-sweat",
       "name": {
         "en": "The Real Sweat",
         "fr": "The Real Sweat"
@@ -4113,6 +4370,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:mead-drink-and-bloody-merry",
       "name": {
         "en": "Mead Drink and Bloody Merry",
         "fr": "Mead Drink and Bloody Merry"
@@ -4129,6 +4387,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:boxpop-brewery",
       "name": {
         "en": "BoxPop Brewery",
         "fr": "BoxPop Brewery"
@@ -4145,6 +4404,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:knox-distillery",
       "name": {
         "en": "Knox Distillery",
         "fr": "Distillerie Knox"
@@ -4161,6 +4421,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sanguine-spirits",
       "name": {
         "en": "Sanguine Spirits",
         "fr": "Sanguine Spirits"
@@ -4177,6 +4438,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:chugg-s",
       "name": {
         "en": "Chugg's",
         "fr": "Chugg's"
@@ -4193,6 +4455,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:abandoned-warehouse-corp",
       "name": {
         "en": "Abandoned Warehouse Corp.",
         "fr": "Abandoned Warehouse Corp."
@@ -4209,6 +4472,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:perfick-potato-co",
       "name": {
         "en": "Perfick Potato Co.",
         "fr": "Perfick Potato Co."
@@ -4225,6 +4489,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:aitor-wire-company",
       "name": {
         "en": "Aitor Wire Company",
         "fr": "Aitor Wire Company"
@@ -4241,6 +4506,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:heavy-duty-garage",
       "name": {
         "en": "Heavy Duty Garage",
         "fr": "Heavy Duty Garage"
@@ -4257,6 +4523,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:andrei-and-son-hand-crafted-wallets",
       "name": {
         "en": "Andrei and Son Hand-Crafted Wallets",
         "fr": "Andrei and Son Hand-Crafted Wallets"
@@ -4273,6 +4540,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brac-brick-factory",
       "name": {
         "en": "Brac Brick Factory",
         "fr": "Briqueterie Brac"
@@ -4289,6 +4557,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:egener-ex",
       "name": {
         "en": "Egener EX",
         "fr": "Egener EX"
@@ -4305,6 +4574,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:kitten-knives",
       "name": {
         "en": "Kitten Knives",
         "fr": "Kitten Knives"
@@ -4321,6 +4591,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:newton-freight-warehouse",
       "name": {
         "en": "Newton Freight Warehouse",
         "fr": "Entrepôt de fret Newton"
@@ -4337,6 +4608,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-industrial-substation",
       "name": {
         "en": "Louisville Industrial Substation",
         "fr": "Poste électrique industriel de Louisville"
@@ -4353,6 +4625,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:rely-manufacturing-company",
       "name": {
         "en": "Rely Manufacturing Company",
         "fr": "Rely Manufacturing Company"
@@ -4369,6 +4642,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:scarlet-oak-distillery",
       "name": {
         "en": "Scarlet Oak Distillery",
         "fr": "Distillerie Scarlet Oak"
@@ -4385,6 +4659,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:scarlet-oak-distillery-airport",
       "name": {
         "en": "Scarlet Oak Distillery (Airport)",
         "fr": "Distillerie Scarlet Oak (aéroport)"
@@ -4401,6 +4676,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:wellington-heights-golf-club",
       "name": {
         "en": "Wellington Heights Golf Club",
         "fr": "Golf de Wellington Heights"
@@ -4417,6 +4693,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:mounted-police-training",
       "name": {
         "en": "Mounted Police Training",
         "fr": "Centre de formation de la police montée"
@@ -4433,6 +4710,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:park-center",
       "name": {
         "en": "Park Center",
         "fr": "Park Center"
@@ -4449,6 +4727,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:evergreen-hill-community-center",
       "name": {
         "en": "Evergreen Hill Community Center",
         "fr": "Centre communautaire d'Evergreen Hill"
@@ -4465,6 +4744,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:evergreen-public-school",
       "name": {
         "en": "Evergreen Public School",
         "fr": "École publique d'Evergreen"
@@ -4481,6 +4761,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:st-vincent-de-paul-church",
       "name": {
         "en": "St. Vincent De Paul Church",
         "fr": "Église Saint-Vincent-de-Paul"
@@ -4497,6 +4778,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:south-louisville-elementary",
       "name": {
         "en": "South Louisville Elementary",
         "fr": "École primaire de South Louisville"
@@ -4513,6 +4795,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:corn-maze",
       "name": {
         "en": "Corn Maze",
         "fr": "Labyrinthe de maïs"
@@ -4529,6 +4812,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:kentucky-rail-freight-logistics",
       "name": {
         "en": "Kentucky Rail Freight & Logistics",
         "fr": "Kentucky Rail Freight & Logistics"
@@ -4545,6 +4829,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bow-wow-wow-dog-nutrition",
       "name": {
         "en": "Bow Wow Wow! Dog Nutrition",
         "fr": "Bow Wow Wow! Dog Nutrition"
@@ -4561,6 +4846,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ivanov-factory-showroom",
       "name": {
         "en": "Ivanov Factory & Showroom",
         "fr": "Ivanov Factory & Showroom"
@@ -4577,6 +4863,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:knox-pack-kitchens",
       "name": {
         "en": "Knox Pack Kitchens",
         "fr": "Knox Pack Kitchens"
@@ -4593,6 +4880,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:steely-revolve-metal-working",
       "name": {
         "en": "Steely Revolve Metal Working",
         "fr": "Steely Revolve Metal Working"
@@ -4609,6 +4897,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:valutech",
       "name": {
         "en": "ValuTech",
         "fr": "ValuTech"
@@ -4625,6 +4914,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:military-homes",
       "name": {
         "en": "Military Homes",
         "fr": "Logements militaires"
@@ -4641,6 +4931,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:louisville-border-camp",
       "name": {
         "en": "Louisville Border Camp",
         "fr": "Camp frontalier de Louisville"
@@ -4657,6 +4948,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:army-checkpoint",
       "name": {
         "en": "Army Checkpoint",
         "fr": "Point de contrôle de l'armée"
@@ -4673,6 +4965,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:exclusion-zone-checkpoint",
       "name": {
         "en": "Exclusion Zone Checkpoint",
         "fr": "Point de contrôle de la zone d'exclusion"
@@ -4689,6 +4982,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:east-military-checkpoint",
       "name": {
         "en": "East Military Checkpoint",
         "fr": "Point de contrôle militaire est"
@@ -4705,6 +4999,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:burnt-town-military-tower",
       "name": {
         "en": "Burnt Town Military Tower",
         "fr": "Mirador de la ville brûlée"
@@ -4721,6 +5016,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:burned-down-police-station",
       "name": {
         "en": "Burned-down Police Station",
         "fr": "Commissariat incendié"
@@ -4731,12 +5027,13 @@
         "y": 4118
       },
       "description": {
-        "en": "<p>The fire took the station, but not necessarily the armoury in the basement. Bring a light.</p>",
-        "fr": "<p>Le feu a emporté le commissariat, mais pas forcément l'armurerie du sous-sol. Prenez une lampe.</p>"
+        "en": "<p>The fire took the station, but not necessarily the armoury. Bring a light.</p>",
+        "fr": "<p>Le feu a emporté le commissariat, mais pas forcément l'armurerie. Prenez une lampe.</p>"
       },
       "custom-icon": "Police"
     },
     {
+      "id": "muldraugh:bible-spirit-baptist-church",
       "name": {
         "en": "Bible Spirit Baptist Church",
         "fr": "Église baptiste Bible Spirit"
@@ -4753,6 +5050,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:leafhill-heights-elementary-school",
       "name": {
         "en": "Leafhill Heights Elementary School",
         "fr": "École primaire de Leafhill Heights"
@@ -4769,6 +5067,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:holy-haven-cemetery",
       "name": {
         "en": "Holy Haven Cemetery",
         "fr": "Cimetière Holy Haven"
@@ -4785,6 +5084,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:lsu-library",
       "name": {
         "en": "LSU Library",
         "fr": "Bibliothèque de LSU"
@@ -4801,6 +5101,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:lsu-athletic-center",
       "name": {
         "en": "LSU Athletic Center",
         "fr": "Centre sportif de LSU"
@@ -4817,6 +5118,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:lsu-student-union",
       "name": {
         "en": "LSU Student Union",
         "fr": "Foyer étudiant de LSU"
@@ -4833,6 +5135,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:lsu-attenborough-sciences-building",
       "name": {
         "en": "LSU Attenborough Sciences Building",
         "fr": "Bâtiment des sciences Attenborough de LSU"
@@ -4849,6 +5152,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:lsu-football-field",
       "name": {
         "en": "LSU Football Field",
         "fr": "Terrain de football de LSU"
@@ -4865,6 +5169,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:notable-tables-showroom",
       "name": {
         "en": "Notable Tables Showroom",
         "fr": "Notable Tables Showroom"
@@ -4881,6 +5186,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:citr-8-wave",
       "name": {
         "en": "Citr-8 Wave",
         "fr": "Citr-8 Wave"
@@ -4897,6 +5203,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:stur-d-knobs",
       "name": {
         "en": "Stur-D-Knobs",
         "fr": "Stur-D-Knobs"
@@ -4913,6 +5220,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:barandas-cards",
       "name": {
         "en": "Barandas Cards",
         "fr": "Barandas Cards"
@@ -4929,6 +5237,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-wheat-dream",
       "name": {
         "en": "The Wheat Dream",
         "fr": "The Wheat Dream"
@@ -4945,6 +5254,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:flex-hinge",
       "name": {
         "en": "Flex.Hinge",
         "fr": "Flex.Hinge"
@@ -4961,6 +5271,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:formosa-music",
       "name": {
         "en": "Formosa Music",
         "fr": "Formosa Music"
@@ -4977,6 +5288,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:s-cockayne-inc",
       "name": {
         "en": "S. Cockayne, Inc.",
         "fr": "S. Cockayne, Inc."
@@ -4993,6 +5305,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:fallas-lake-church",
       "name": {
         "en": "Fallas Lake Church",
         "fr": "Église de Fallas Lake"
@@ -5009,6 +5322,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:fallas-lake-police-station",
       "name": {
         "en": "Fallas Lake Police Station",
         "fr": "Poste de police de Fallas Lake"
@@ -5025,6 +5339,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:fallas-lake-town-hall",
       "name": {
         "en": "Fallas Lake Town Hall",
         "fr": "Mairie de Fallas Lake"
@@ -5041,6 +5356,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:fallas-lake-train-station",
       "name": {
         "en": "Fallas Lake Train Station",
         "fr": "Gare de Fallas Lake"
@@ -5057,6 +5373,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:tombstone-custom-carvings-sculptures-more",
       "name": {
         "en": "Tombstone Custom Carvings Sculptures & More",
         "fr": "Tombstone Custom Carvings Sculptures & More"
@@ -5064,7 +5381,7 @@
       "type": "Cemetery",
       "position": {
         "x": 7256,
-        "y": 8496
+        "y": 8596
       },
       "description": {
         "en": "<p>Custom tombstones carved with love. There's a very long waiting list.</p>",
@@ -5073,6 +5390,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:aimerica-guns-ammo",
       "name": {
         "en": "AIMerica Guns & Ammo",
         "fr": "AIMerica Guns & Ammo"
@@ -5089,6 +5407,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:little-eden-farm-produce",
       "name": {
         "en": "Little Eden Farm Produce",
         "fr": "Little Eden Farm Produce"
@@ -5105,6 +5424,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:clock-tower-blossoms",
       "name": {
         "en": "Clock Tower Blossoms",
         "fr": "Clock Tower Blossoms"
@@ -5121,6 +5441,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-fermented-watermelon",
       "name": {
         "en": "The Fermented Watermelon",
         "fr": "The Fermented Watermelon"
@@ -5137,6 +5458,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-horseshoe",
       "name": {
         "en": "The Horseshoe",
         "fr": "The Horseshoe"
@@ -5153,6 +5475,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:fallas-lake-stables",
       "name": {
         "en": "Fallas Lake Stables",
         "fr": "Écuries de Fallas Lake"
@@ -5169,6 +5492,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:j-k-johnson-s-scrapyard-recycling-restoration",
       "name": {
         "en": "J.K. Johnson's Scrapyard Recycling & Restoration",
         "fr": "J.K. Johnson's Scrapyard Recycling & Restoration"
@@ -5185,6 +5509,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-midwest-hotel",
       "name": {
         "en": "The Midwest Hotel",
         "fr": "The Midwest Hotel"
@@ -5201,6 +5526,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ekron-community-college",
       "name": {
         "en": "Ekron Community College",
         "fr": "Université communautaire d'Ekron"
@@ -5217,6 +5543,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ekron-fire-department",
       "name": {
         "en": "Ekron Fire Department",
         "fr": "Caserne de pompiers d'Ekron"
@@ -5233,6 +5560,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:abandoned-orphanage",
       "name": {
         "en": "Abandoned Orphanage",
         "fr": "Orphelinat abandonné"
@@ -5249,6 +5577,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ekron-army-tents",
       "name": {
         "en": "Ekron Army Tents",
         "fr": "Tentes militaires d'Ekron"
@@ -5265,6 +5594,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ekron-train-station",
       "name": {
         "en": "Ekron Train Station",
         "fr": "Gare d'Ekron"
@@ -5281,6 +5611,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:crop-circle-farm-supplies",
       "name": {
         "en": "Crop Circle Farm Supplies",
         "fr": "Crop Circle Farm Supplies"
@@ -5297,6 +5628,7 @@
       "custom-icon": "Farm"
     },
     {
+      "id": "muldraugh:barrel-o-gun",
       "name": {
         "en": "Barrel o' Gun",
         "fr": "Barrel o' Gun"
@@ -5313,6 +5645,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:e-z-go-banking",
       "name": {
         "en": "E-Z Go Banking",
         "fr": "E-Z Go Banking"
@@ -5329,6 +5662,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:circuital-healing-computer-repair",
       "name": {
         "en": "Circuital Healing Computer Repair",
         "fr": "Circuital Healing Computer Repair"
@@ -5345,6 +5679,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bookman-s-holiday",
       "name": {
         "en": "Bookman's Holiday",
         "fr": "Bookman's Holiday"
@@ -5361,6 +5696,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:mad-dan-s-den",
       "name": {
         "en": "Mad Dan's Den",
         "fr": "Mad Dan's Den"
@@ -5377,6 +5713,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:sweet-dreams",
       "name": {
         "en": "Sweet Dreams",
         "fr": "Sweet Dreams"
@@ -5393,6 +5730,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:home-sweet-gnome",
       "name": {
         "en": "Home Sweet Gnome",
         "fr": "Home Sweet Gnome"
@@ -5409,6 +5747,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:wrecked-train",
       "name": {
         "en": "Wrecked Train",
         "fr": "Train accidenté"
@@ -5425,6 +5764,7 @@
       "custom-icon": "TrainStation"
     },
     {
+      "id": "muldraugh:amz-steel",
       "name": {
         "en": "AMZ Steel",
         "fr": "AMZ Steel"
@@ -5441,6 +5781,7 @@
       "custom-icon": "Factory"
     },
     {
+      "id": "muldraugh:abandoned-factory",
       "name": {
         "en": "Abandoned Factory",
         "fr": "Usine abandonnée"
@@ -5457,6 +5798,7 @@
       "custom-icon": "Factory"
     },
     {
+      "id": "muldraugh:railway-street-welding-factory",
       "name": {
         "en": "Railway Street Welding Factory",
         "fr": "Usine de soudure de Railway Street"
@@ -5473,6 +5815,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:blue-white-bar",
       "name": {
         "en": "Blue & White Bar",
         "fr": "Blue & White Bar"
@@ -5489,6 +5832,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ekron-family-medical-center",
       "name": {
         "en": "Ekron Family Medical Center",
         "fr": "Centre médical familial d'Ekron"
@@ -5505,6 +5849,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:deerhead-lake-park-ranger",
       "name": {
         "en": "Deerhead Lake Park Ranger",
         "fr": "Gardes forestiers de Deerhead Lake"
@@ -5521,6 +5866,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:jamieton-army-surplus",
       "name": {
         "en": "Jamieton Army Surplus",
         "fr": "Jamieton Army Surplus"
@@ -5537,6 +5883,7 @@
       "custom-icon": "Military"
     },
     {
+      "id": "muldraugh:doe-valley-county-offices",
       "name": {
         "en": "Doe Valley County Offices",
         "fr": "Bureaux du comté à Doe Valley"
@@ -5553,6 +5900,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:doe-valley-medical-clinic",
       "name": {
         "en": "Doe Valley Medical Clinic",
         "fr": "Clinique de Doe Valley"
@@ -5569,6 +5917,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:lenny-s-car-repair",
       "name": {
         "en": "Lenny's Car Repair",
         "fr": "Lenny's Car Repair"
@@ -5585,6 +5934,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:doe-valley-camping-store",
       "name": {
         "en": "Doe Valley Camping Store",
         "fr": "Magasin de camping de Doe Valley"
@@ -5601,6 +5951,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:coalfield-cemetery",
       "name": {
         "en": "Coalfield Cemetery",
         "fr": "Cimetière de Coalfield"
@@ -5617,6 +5968,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:el-grande-saloon",
       "name": {
         "en": "El Grande Saloon",
         "fr": "El Grande Saloon"
@@ -5633,6 +5985,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:coalfield-sheriff-s-office",
       "name": {
         "en": "Coalfield Sheriff's Office",
         "fr": "Bureau du shérif de Coalfield"
@@ -5649,6 +6002,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:smith-farrier",
       "name": {
         "en": "Smith & Farrier",
         "fr": "Smith & Farrier"
@@ -5665,6 +6019,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:coalfield-historic-bank",
       "name": {
         "en": "Coalfield Historic Bank",
         "fr": "Banque historique de Coalfield"
@@ -5681,6 +6036,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brandenburg-fire-department",
       "name": {
         "en": "Brandenburg Fire Department",
         "fr": "Caserne de pompiers de Brandenburg"
@@ -5697,6 +6053,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brandenburg-shelter",
       "name": {
         "en": "Brandenburg Shelter",
         "fr": "Refuge de Brandenburg"
@@ -5713,6 +6070,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:maj-saunders-middle-school",
       "name": {
         "en": "Maj. Saunders Middle School",
         "fr": "Collège Maj. Saunders"
@@ -5729,6 +6087,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:church-of-the-holy-redeemer",
       "name": {
         "en": "Church of the Holy Redeemer",
         "fr": "Église du Saint-Rédempteur"
@@ -5745,6 +6104,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brandenburg-police-station",
       "name": {
         "en": "Brandenburg Police Station",
         "fr": "Poste de police de Brandenburg"
@@ -5761,6 +6121,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:golden-sunset-nursing-home",
       "name": {
         "en": "Golden Sunset Nursing Home",
         "fr": "Maison de retraite Golden Sunset"
@@ -5777,6 +6138,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brandenburg-community-center",
       "name": {
         "en": "Brandenburg Community Center",
         "fr": "Centre communautaire de Brandenburg"
@@ -5793,6 +6155,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:resting-pines-chapel",
       "name": {
         "en": "Resting Pines Chapel",
         "fr": "Chapelle Resting Pines"
@@ -5809,6 +6172,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brandenburg-military-blockade",
       "name": {
         "en": "Brandenburg Military Blockade",
         "fr": "Barrage militaire de Brandenburg"
@@ -5825,6 +6189,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brandenburg-judicial-court",
       "name": {
         "en": "Brandenburg Judicial Court",
         "fr": "Tribunal de Brandenburg"
@@ -5841,6 +6206,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brandenburg-airfield",
       "name": {
         "en": "Brandenburg Airfield",
         "fr": "Aérodrome de Brandenburg"
@@ -5857,6 +6223,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:blinov-s",
       "name": {
         "en": "Blinov's",
         "fr": "Blinov's"
@@ -5873,6 +6240,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:bruno-s-used-cars",
       "name": {
         "en": "Bruno's Used Cars",
         "fr": "Bruno's Used Cars"
@@ -5889,6 +6257,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:grow-haven",
       "name": {
         "en": "Grow Haven",
         "fr": "Grow Haven"
@@ -5905,6 +6274,7 @@
       "custom-icon": "Farm"
     },
     {
+      "id": "muldraugh:let-there-be-light",
       "name": {
         "en": "Let There Be Light",
         "fr": "Let There Be Light"
@@ -5921,6 +6291,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:memento-ammori",
       "name": {
         "en": "Memento Ammori",
         "fr": "Memento Ammori"
@@ -5937,6 +6308,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:destroyed-train-yard",
       "name": {
         "en": "Destroyed Train Yard",
         "fr": "Gare de triage détruite"
@@ -5953,6 +6325,7 @@
       "custom-icon": "TrainStation"
     },
     {
+      "id": "muldraugh:temari-pearl",
       "name": {
         "en": "Temari Pearl",
         "fr": "Temari Pearl"
@@ -5969,6 +6342,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:norm-s-shake-n-sandwiches",
       "name": {
         "en": "Norm's Shake n' Sandwiches",
         "fr": "Norm's Shake n' Sandwiches"
@@ -5985,6 +6359,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:five-alarm-firehouse-chili",
       "name": {
         "en": "Five Alarm Firehouse Chili",
         "fr": "Five Alarm Firehouse Chili"
@@ -6001,6 +6376,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:joey-s-cuppa",
       "name": {
         "en": "Joey's Cuppa",
         "fr": "Joey's Cuppa"
@@ -6017,6 +6393,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:porkin-chophouse",
       "name": {
         "en": "Porkin' Chophouse",
         "fr": "Porkin' Chophouse"
@@ -6033,6 +6410,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:outside-notes",
       "name": {
         "en": "Outside Notes",
         "fr": "Outside Notes"
@@ -6049,6 +6427,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:cat-on-a-hot-tin-grill",
       "name": {
         "en": "Cat on a Hot Tin Grill",
         "fr": "Cat on a Hot Tin Grill"
@@ -6065,6 +6444,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:destroyed-motel",
       "name": {
         "en": "Destroyed Motel",
         "fr": "Motel détruit"
@@ -6081,6 +6461,7 @@
       "custom-icon": "Motel"
     },
     {
+      "id": "muldraugh:brandenburg-hotel",
       "name": {
         "en": "Brandenburg Hotel",
         "fr": "Hôtel de Brandenburg"
@@ -6097,6 +6478,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brenford-s-quill-manor",
       "name": {
         "en": "Brenford's Quill Manor",
         "fr": "Manoir Brenford's Quill"
@@ -6113,6 +6495,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:painful-tooth",
       "name": {
         "en": "Painful Tooth",
         "fr": "Painful Tooth"
@@ -6129,6 +6512,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brandenburg-walk-in-medical-clinic",
       "name": {
         "en": "Brandenburg Walk-in Medical Clinic",
         "fr": "Clinique sans rendez-vous de Brandenburg"
@@ -6145,6 +6529,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-first-chapel",
       "name": {
         "en": "Irvington First Chapel",
         "fr": "Première chapelle d'Irvington"
@@ -6161,6 +6546,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-army-barracks",
       "name": {
         "en": "Irvington Army Barracks",
         "fr": "Caserne militaire d'Irvington"
@@ -6177,6 +6563,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-power-station",
       "name": {
         "en": "Irvington Power Station",
         "fr": "Centrale électrique d'Irvington"
@@ -6193,6 +6580,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-elementary",
       "name": {
         "en": "Irvington Elementary",
         "fr": "École primaire d'Irvington"
@@ -6209,6 +6597,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-public-pool",
       "name": {
         "en": "Irvington Public Pool",
         "fr": "Piscine municipale d'Irvington"
@@ -6225,6 +6614,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-police-station",
       "name": {
         "en": "Irvington Police Station",
         "fr": "Poste de police d'Irvington"
@@ -6241,6 +6631,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-fire-department",
       "name": {
         "en": "Irvington Fire Department",
         "fr": "Caserne de pompiers d'Irvington"
@@ -6257,6 +6648,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-town-hall",
       "name": {
         "en": "Irvington Town Hall",
         "fr": "Mairie d'Irvington"
@@ -6273,6 +6665,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:hobbs-perkins-hardware",
       "name": {
         "en": "Hobbs & Perkins Hardware",
         "fr": "Hobbs & Perkins Hardware"
@@ -6289,6 +6682,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:love-duet-bride-groom-boutique",
       "name": {
         "en": "Love Duet Bride & Groom Boutique",
         "fr": "Love Duet Bride & Groom Boutique"
@@ -6305,6 +6699,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-wizard-s-keep",
       "name": {
         "en": "The Wizard's Keep",
         "fr": "The Wizard's Keep"
@@ -6321,6 +6716,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:quicker-liquor",
       "name": {
         "en": "Quicker Liquor",
         "fr": "Quicker Liquor"
@@ -6337,6 +6733,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:well-regulated-militia-gear-supply",
       "name": {
         "en": "Well Regulated Militia Gear & Supply",
         "fr": "Well Regulated Militia Gear & Supply"
@@ -6353,6 +6750,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:beef-chunk-jerky-co",
       "name": {
         "en": "Beef Chunk Jerky Co.",
         "fr": "Beef Chunk Jerky Co."
@@ -6369,6 +6767,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:a-1-hay",
       "name": {
         "en": "A-1 Hay",
         "fr": "A-1 Hay"
@@ -6385,6 +6784,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:brott-cattle-farm",
       "name": {
         "en": "Brott Cattle Farm",
         "fr": "Ferme d'élevage Brott"
@@ -6401,6 +6801,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:f-arable",
       "name": {
         "en": "F. Arable",
         "fr": "F. Arable"
@@ -6417,6 +6818,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:metalhead-tool-shop",
       "name": {
         "en": "Metalhead Tool Shop",
         "fr": "Metalhead Tool Shop"
@@ -6433,6 +6835,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:stuart-log",
       "name": {
         "en": "Stuart & Log",
         "fr": "Stuart & Log"
@@ -6449,6 +6852,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-trainyard",
       "name": {
         "en": "Irvington Trainyard",
         "fr": "Gare de triage d'Irvington"
@@ -6465,6 +6869,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:dia-de-los-tacos",
       "name": {
         "en": "Dia de los Tacos",
         "fr": "Dia de los Tacos"
@@ -6481,6 +6886,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:lucky-noodle",
       "name": {
         "en": "Lucky Noodle",
         "fr": "Lucky Noodle"
@@ -6497,6 +6903,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-gun-club",
       "name": {
         "en": "Irvington Gun Club",
         "fr": "Club de tir d'Irvington"
@@ -6513,6 +6920,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ol-rodney-s-countrytime-steakhouse",
       "name": {
         "en": "Ol' Rodney's Countrytime Steakhouse",
         "fr": "Ol' Rodney's Countrytime Steakhouse"
@@ -6529,6 +6937,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:mr-sunshine-diner",
       "name": {
         "en": "Mr. Sunshine Diner",
         "fr": "Mr. Sunshine Diner"
@@ -6545,6 +6954,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-bulls-stool",
       "name": {
         "en": "The Bulls Stool",
         "fr": "The Bulls Stool"
@@ -6555,12 +6965,13 @@
         "y": 14664
       },
       "description": {
-        "en": "<p>A rowdy bar with a mechanical bull. Hold on for eight seconds, then run for much longer.</p>",
-        "fr": "<p>Un bar bruyant avec un taureau mécanique. Tenez huit secondes, puis courez beaucoup plus longtemps.</p>"
+        "en": "<p>A rowdy bar.</p>",
+        "fr": "<p>Un bar bruyant.</p>"
       },
       "custom-icon": false
     },
     {
+      "id": "muldraugh:pleasant-motel",
       "name": {
         "en": "Pleasant Motel",
         "fr": "Pleasant Motel"
@@ -6577,6 +6988,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:dr-lewin-family-md",
       "name": {
         "en": "Dr. Lewin Family MD",
         "fr": "Dr Lewin, médecin de famille"
@@ -6593,6 +7005,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:irvington-camping-grounds",
       "name": {
         "en": "Irvington Camping Grounds",
         "fr": "Terrain de camping d'Irvington"
@@ -6609,6 +7022,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:first-cross-baptist-church",
       "name": {
         "en": "First Cross Baptist Church",
         "fr": "Église baptiste First Cross"
@@ -6625,6 +7039,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-caban-center-for-wildlife-rehabilitation",
       "name": {
         "en": "The Caban Center For Wildlife Rehabilitation",
         "fr": "Centre Caban de réhabilitation de la faune"
@@ -6641,6 +7056,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ovo-farms",
       "name": {
         "en": "Ovo Farms",
         "fr": "Ovo Farms"
@@ -6657,6 +7073,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:speedy-go",
       "name": {
         "en": "Speedy GO",
         "fr": "Speedy GO"
@@ -6673,6 +7090,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:blair-s-potted-paradise",
       "name": {
         "en": "Blair's Potted Paradise",
         "fr": "Blair's Potted Paradise"
@@ -6689,6 +7107,7 @@
       "custom-icon": "Farm"
     },
     {
+      "id": "muldraugh:guns-unlimited",
       "name": {
         "en": "Guns Unlimited",
         "fr": "Guns Unlimited"
@@ -6705,6 +7124,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:ky-wastewater-treatment-plant",
       "name": {
         "en": "KY Wastewater Treatment Plant",
         "fr": "Station d'épuration du Kentucky"
@@ -6721,6 +7141,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:the-darkwallow-lake-guest-house",
       "name": {
         "en": "The Darkwallow Lake Guest House",
         "fr": "Maison d'hôtes de Darkwallow Lake"
@@ -6737,6 +7158,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:hodgetts-farm",
       "name": {
         "en": "Hodgetts Farm",
         "fr": "Ferme Hodgetts"
@@ -6753,6 +7175,7 @@
       "custom-icon": false
     },
     {
+      "id": "muldraugh:construction-site",
       "name": {
         "en": "Construction Site",
         "fr": "Chantier"
@@ -6767,6 +7190,40 @@
         "fr": "<p>Un immeuble qui ne sera jamais terminé. Des planches, des clous et une grue avec vue.</p>"
       },
       "custom-icon": "Hardware"
+    },
+    {
+      "id": "muldraugh:rosewood-baptist-church",
+      "name": {
+        "en": "Rosewood Baptist Church",
+        "fr": "Église baptiste de Rosewood"
+      },
+      "type": "Church",
+      "position": {
+        "x": 8279,
+        "y": 11542
+      },
+      "description": {
+        "en": "<p>Sunday sermons, potluck suppers and a choir you could hear from the highway.</p><p>The pews are still there if you need a moment of reflection. Check under them first.</p>",
+        "fr": "<p>Sermons du dimanche, repas partagés et une chorale qu'on entendait depuis l'autoroute.</p><p>Les bancs sont toujours là si vous avez besoin d'un moment de recueillement. Regardez d'abord en dessous.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "id": "muldraugh:rosewood-christian-church",
+      "name": {
+        "en": "Rosewood Christian Church",
+        "fr": "Église Chrétienne de Rosewood"
+      },
+      "type": "Church",
+      "position": {
+        "x": 8124,
+        "y": 11514
+      },
+      "description": {
+        "en": "<p>A modest little church where Rosewood prayed every Sunday for rain, good harvests and a better football season.</p><p>Prayers are still welcome. Answers, less so.</p>",
+        "fr": "<p>Une petite église modeste où Rosewood priait chaque dimanche pour la pluie, de bonnes récoltes et une meilleure saison de football.</p><p>Les prières sont toujours les bienvenues. Les réponses, un peu moins.</p>"
+      },
+      "custom-icon": false
     }
   ]
 }
