@@ -173,7 +173,7 @@
         },
         {
             "name": "Shadyside Slough",
-            "style": "water-nofade",
+            "style": "water-small",
             "position": [5604, 10183]
         },
         {
@@ -188,7 +188,7 @@
         },
         {
             "name": "Ellroy Creek",
-            "style": "water-nofade",
+            "style": "water-small",
             "position": [
                 [5530, 10145],
                 [5528, 10223],
@@ -209,7 +209,7 @@
         },
         {
             "name": "James River",
-            "style": "water-nofade",
+            "style": "water-small",
             "position": [
                 [5442, 10296],
                 [5340, 10336],
