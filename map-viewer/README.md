@@ -63,7 +63,7 @@ When the repository also has data for that mod, the higher version wins: the mod
 ```
 
 - `name` (optional): overrides the city names for this map (city labels from its `worldmap-annotations.lua` or `map.info`). Has no effect for `muldraugh`.
-- `hide-streets` (optional): `true` hides the streets and railways of every other map (vanilla included) on the cells of this map, cut exactly at the cell borders. Use it for a map that replaces vanilla cells without shipping its own `streets.xml`, so old roads no longer run through it. The map's own streets and every `<key>-streets.xml` are always kept. Has no effect for `muldraugh`.
+- `hide-streets` (optional): `true` hides the streets and railways of every other map (vanilla included) on the cells of this map, cut exactly at the cell borders. Without it, pModZ already does what the game does: the streets of a map are cut where a map loaded before it (higher in the map order) has cells. `hide-streets` goes further and also hides the streets of maps loaded before this one. The map's own streets and every `<key>-streets.xml` are always kept. Has no effect for `muldraugh`.
 - `hide-name` (optional): `true` hides every city name the app found for this map (from its `worldmap-annotations.lua` or `map.info`). `name` then has no effect. Use it with `labels` to replace wrong or duplicated names.
 - `labels` (optional): names to write on the map, like the labels of the in-game map (`worldmap-annotations.lua`). They are displayed like the map's own labels, with or without `hide-name`. A label that is invalid (no name, unknown style, bad position) is skipped.
   - `name`: the text. Use `\n` for a line break. Write it in normal case (`Shadyside Lake`): a name written entirely in capitals is shown in title case (`DEERHEAD LAKE` → `Deerhead Lake`), like the game's own labels.
@@ -87,7 +87,7 @@ When the repository also has data for that mod, the higher version wins: the mod
   - `id`: unique identifier in the form `<key>:<lowercase-name-with-hyphens>` (`muldraugh:west-point-fire-department`). It must never change once published, even if the name changes: other files use it to invalidate POIs. A POI without an `id` is displayed but cannot be invalidated.
   - `name`: name shown on hover and on the card. Object per language (`en`, `fr`, …) or plain string (treated as `en`).
   - `type` (optional): category, which selects the icon, its color, and the translated label. Recognized types (ignoring case, hyphens, and spaces): `FireDepartment`, `Police`, `Hospital`, `Pharmacy`, `GroceryStore`, `Restaurant`, `Cafe`, `Bar`, `GasStation`, `GunStore`, `Hardware`, `Mechanic`, `Clothing`, `Bookstore`, `Library`, `Hotel`, `School`, `Bank`, `Church`, `Warehouse`, `Military`, `Motel`, `TrailerPark`, `Farm`, `Prison`, `Office`, `PostOffice`, `ElectronicsStore`, `SportsStore`, `Mall`, `Museum`, `TrainStation`, `Airport`, `Boat`, `Camping`, `Lumberjacks`, `GatedCommunity`, `HorseRanch`, `Race`, `Stadium`, `Park`, `Shop`, `Factory`, `Government`, `Cemetery`, `Theater`, `Media`, `Gym`, `Brewery`, `Utility`, `Abandoned`, `Entertainment`, `CommunityCenter`, `Other`, and some synonyms (`FireStation`, `Clinic`, `Supermarket`, `Garage`, `Jail`, `Ranch`, `Store`, `TownHall`, `Cinema`, `Distillery`, …). An unknown type keeps a generic icon and is displayed as-is (`GolfCourse` → "Golf Course").
-  - `position`: `x`, `y` in tiles, using the game's coordinates (for a modded map, its original position: pModZ applies the offset itself if the map was moved).
+  - `position`: `{ "x": …, "y": … }` or `[x, y]`, in tiles, using the game's coordinates (for a modded map, its original position: pModZ applies the offset itself if the map was moved).
   - `description` (optional): card text, per language or plain string. Limited HTML: `p`, `br`, `b`, `strong`, `i`, `em`, `u`, `s`, `small`, `span`, `ul`, `ol`, `li`, `h3`, `h4`, `blockquote`, `hr`. Other tags are reduced to their text (links, images, and scripts removed), and all attributes are ignored.
   - `custom-icon` (optional): `false`, or the name of a type to use its icon without changing the displayed category.
 
@@ -119,3 +119,12 @@ Same format as the game's `media/maps/<map>/streets.xml`, so the file can be cop
 The easiest way to write it is the street editor of the Viewer (Tools > Edit streets): it saves `<key>-streets.xml` and `<key>-data.json` (with `hide-streets`) in `%APPDATA%\pmodz\map-viewer.local\`, ready to be copied here. A mod can also ship `pmodz/streets.xml` next to its `pmodz/map-data.json`.
 
 The editor starts from the newest data it knows for that map: its local copy if there is one, otherwise the repository file or the mod's own `pmodz/` files (the newer version wins, as above). It records where it started in a `based-on` field of `<key>-data.json` (source, version and a fingerprint of the content). pModZ ignores this field everywhere else, so it can stay in a published file. When the repository or the mod later changes, the Viewer warns that the local copy hides newer data and lets you compare both, then keep your edits or take the new data.
+
+## In the game
+
+The street editor has a "Use in the game" switch per profile. When on, pModZ writes a `pModZ - Streets` mod (`Zomboid\mods\pModZ_Streets`) and adds it to the profile:
+
+- the added streets (`<key>-streets.xml`, `pmodz/streets.xml`) appear on the in-game map;
+- the `streets.xml` of each map whose streets are cut are replaced, for the map display only, by copies cut by pModZ. The game cuts them on its own, but on its old 300-tile grid, and it still draws a street when it is entirely covered.
+
+The mod only acts when the game runs with the exact list of maps it was built for; otherwise the game behaves as usual. pModZ rebuilds it when the profile is applied. Navigation zones built from the streets (random car crashes, survivors in hordes) are not changed yet.
