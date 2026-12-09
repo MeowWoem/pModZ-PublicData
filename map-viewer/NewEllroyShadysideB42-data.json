@@ -1,44 +1,220 @@
 {
-	"hide-streets": true,
-	"pois": [
-		{
-		  "id": "newellroy:fossoil",
-		  "name": {
-			"en": "Fossoil (New Ellroy)",
-			"fr": "Fossoil (New Ellroy)"
-		  },
-		  "type": "GasStation",
-		  "position": [5269, 10401],
-		  "description": {
-			"en": "<p>Kentucky's favourite gas station. The fuel is still in the tanks underground, waiting for someone with a generator.</p>",
-			"fr": "<p>La station préférée du Kentucky. L'essence dort encore dans les cuves, en attendant quelqu'un avec un groupe électrogène.</p>"
-		  },
-		  "custom-icon": false
-		},
-		{
-		  "name": {
-			"en": "E.P. Tools (New Ellroy)",
-			"fr": "E.P. Tools (New Ellroy)"
-		  },
-		  "type": "Hardware",
-		  "position": [5376, 10345],
-		  "description": {
-			"en": "<p>Tools for every job. Your job now: survive.</p>",
-			"fr": "<p>Des outils pour tous les travaux. Votre travail maintenant : survivre.</p>"
-		  },
-		  "custom-icon": false
-		}
-	],
-	"labels": [
-		{ "name": "New Ellroy", "style": "town", "position": [5402, 10268]},
-		{ "name": "Shadyside Asylum", "style": "place", "position": [6215, 10068]},
-		{ "name": "Shadyside Lake", "style": "water", "position": [5781, 10071]},
-		{ "name": "Shadyside Slough", "style": "water-nofade", "position": [5604, 10183]},
-		{ "name": "Ellroy Lake", "style": "water", "position": [5624, 10047]},
-		{ "name": "Timber's Pond", "style": "water", "position": [5481, 10256]},
-		{ "name": "Ellroy Creek", "style": "water-nofade", "position": [[5530, 10145], [5528, 10223], [5556, 10248], [5558, 10324], [5543, 10405]]},
-		{ "name": "James Lake", "style": "water", "position": [5218, 10323]},
-		{ "name": "Timberline Bog", "style": "water", "position": [5490, 10465]},
-		{ "name": "James River", "style": "water-nofade", "position": [[5442, 10296], [5340, 10336], [5318, 10412]]}
-	]
+    "hide-streets": true,
+    "pois": [
+        {
+            "id": "newellroy:fossoil",
+            "name": {
+                "en": "Fossoil (New Ellroy)",
+                "fr": "Fossoil (New Ellroy)"
+            },
+            "type": "GasStation",
+            "position": [5269, 10401],
+            "description": {
+                "en": "<p>Kentucky's favourite gas station. The fuel is still in the tanks underground, waiting for someone with a generator.</p>",
+                "fr": "<p>La station préférée du Kentucky. L'essence dort encore dans les cuves, en attendant quelqu'un avec un groupe électrogène.</p>"
+            },
+            "custom-icon": false
+        },
+        {
+            "name": {
+                "en": "E.P. Tools (New Ellroy)",
+                "fr": "E.P. Tools (New Ellroy)"
+            },
+            "type": "Hardware",
+            "position": [5376, 10345],
+            "description": {
+                "en": "<p>Tools for every job. Your job now: survive.</p>",
+                "fr": "<p>Des outils pour tous les travaux. Votre travail maintenant : survivre.</p>"
+            },
+            "custom-icon": false
+        },
+        {
+            "id": "newellroy:pizza-whirled-newellroy",
+            "name": {
+                "en": "Pizza Whirled (New Ellroy)",
+                "fr": "Pizza Whirled (New Ellroy)"
+            },
+            "type": "Restaurant",
+            "position": [5276, 10109],
+            "description": {
+                "en": "<p>Pizza in thirty minutes or it's free. It's been a lot longer than thirty minutes.</p>",
+                "fr": "<p>La pizza en trente minutes ou elle est offerte. Ça fait beaucoup plus de trente minutes.</p>"
+            },
+            "custom-icon": false
+        },
+        {
+            "id": "newellroy:spiffo-s-newellroy",
+            "name": {
+                "en": "Spiffo's (New Ellroy)",
+                "fr": "Spiffo's (New Ellroy)"
+            },
+            "type": "Restaurant",
+            "position": [5277, 10078],
+            "description": {
+                "en": "<p>Burgers served by a giant raccoon mascot. Spiffo is still smiling. Nobody else is.</p>",
+                "fr": "<p>Des burgers servis par une mascotte raton laveur géante. Spiffo sourit toujours. Plus personne d'autre.</p>"
+            },
+            "custom-icon": false
+        },
+        {
+            "id": "newellroy:medical-center",
+            "name": {
+                "en": "Medical Center of New Ellroy",
+                "fr": "Centre médical de New Ellroy"
+            },
+            "type": "Hospital",
+            "position": [5387, 10233],
+            "description": {
+                "en": "<p>Family doctors for families. Most of the families came in at the same time.</p>",
+                "fr": "<p>Des médecins de famille pour les familles. La plupart des familles sont venues en même temps.</p>"
+            },
+            "custom-icon": false
+        },
+        {
+            "id": "newellroy:bite-me-dental",
+            "name": {
+                "en": "Bite Me Dental",
+                "fr": "Bite Me Dental"
+            },
+            "type": "Hospital",
+            "position": [5388, 10268],
+            "description": {
+                "en": "<p>The clinic's slogan was a local favorite. Turns out, people took it a bit too literally.</p>",
+                "fr": "<p>Le slogan du cabinet était très populaire dans le quartier. Il faut croire que les habitants l'ont pris un peu trop au pied de la lettre.</p>"
+            },
+            "custom-icon": false
+        },
+        {
+            "id": "newellroy:car-fix-ation-newellroy",
+            "name": {
+                "en": "Car Fix-Ation (New Ellroy)",
+                "fr": "Car Fix-Ation (New Ellroy)"
+            },
+            "type": "Mechanic",
+            "position": [5428, 10264],
+            "description": {
+                "en": "<p>A garage for car fanatics. A working car is the most valuable thing in Kentucky right now.</p>",
+                "fr": "<p>Un garage pour fous de voitures. Une voiture qui roule, c'est ce qu'il y a de plus précieux au Kentucky en ce moment.</p>"
+            },
+            "custom-icon": false
+        },
+        {
+            "id": "newellroy:newellroy-fire-department",
+            "name": {
+                "en": "New Ellroy Fire Department",
+                "fr": "Caserne de pompiers de New Ellroy"
+            },
+            "type": "FireDepartment",
+            "position": [5431, 10218],
+            "description": {
+                "en": "<p>Axes, fire trucks and very sturdy jackets. Everything a modern survivor could ask for.</p>",
+                "fr": "<p>Des haches, des camions de pompiers et des vestes très solides. Tout ce qu'un survivant moderne peut désirer.</p>"
+            },
+            "custom-icon": false
+        },
+        {
+            "id": "newellroy:newellroy-police-station",
+            "name": {
+                "en": "New Ellroy Police Station",
+                "fr": "Poste de police de New Ellroy"
+            },
+            "type": "Police",
+            "position": [5351, 10380],
+            "description": {
+                "en": "<p>A small-town police station with a small-town armoury. Small, but better than nothing.</p>",
+                "fr": "<p>Un poste de police de petite ville avec une armurerie de petite ville. Petite, mais mieux que rien.</p>"
+            },
+            "custom-icon": false
+        },
+        {
+            "id": "newellroy:cemetery",
+            "name": {
+                "en": "Cemetery of New Ellroy",
+                "fr": "Cimetière de New Ellroy"
+            },
+            "type": "Cemetery",
+            "position": [5328, 10268],
+            "description": {
+                "en": "<p>The safest place in town, at least for the residents who stayed put.</p>",
+                "fr": "<p>L'endroit le plus sûr de la ville, du moins pour les résidents qui sont restés à leur place.</p>"
+            },
+            "custom-icon": false
+        },
+        {
+            "id": "newellroy:main-diner",
+            "name": {
+                "en": "James's Diner",
+                "fr": "James's Diner"
+            },
+            "type": "Restaurant",
+            "position": [5379, 10382],
+            "description": {
+                "en": "<p>Pancakes, coffee refills and truckers telling tall tales. The tallest one just came true.</p>",
+                "fr": "<p>Pancakes, café à volonté et routiers qui racontaient des histoires à dormir debout. La plus grosse vient de se réaliser.</p>"
+            },
+            "custom-icon": false
+        }
+    ],
+    "labels": [
+        {
+            "name": "New Ellroy",
+            "style": "town",
+            "position": [5402, 10268]
+        },
+        {
+            "name": "Shadyside Asylum",
+            "style": "place",
+            "position": [6215, 10068]
+        },
+        {
+            "name": "Shadyside Lake",
+            "style": "water",
+            "position": [5781, 10071]
+        },
+        {
+            "name": "Shadyside Slough",
+            "style": "water-nofade",
+            "position": [5604, 10183]
+        },
+        {
+            "name": "Ellroy Lake",
+            "style": "water",
+            "position": [5624, 10047]
+        },
+        {
+            "name": "Timber's Pond",
+            "style": "water",
+            "position": [5481, 10256]
+        },
+        {
+            "name": "Ellroy Creek",
+            "style": "water-nofade",
+            "position": [
+                [5530, 10145],
+                [5528, 10223],
+                [5556, 10248],
+                [5558, 10324],
+                [5543, 10405]
+            ]
+        },
+        {
+            "name": "James Lake",
+            "style": "water",
+            "position": [5218, 10323]
+        },
+        {
+            "name": "Timberline Bog",
+            "style": "water",
+            "position": [5490, 10465]
+        },
+        {
+            "name": "James River",
+            "style": "water-nofade",
+            "position": [
+                [5442, 10296],
+                [5340, 10336],
+                [5318, 10412]
+            ]
+        }
+    ]
 }

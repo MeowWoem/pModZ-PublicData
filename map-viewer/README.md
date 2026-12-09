@@ -53,7 +53,7 @@ When the repository also has data for that mod, the higher version wins: the mod
       "id": "muldraugh:rosewood-fire-department",
       "name": { "en": "Rosewood Fire Department", "fr": "Caserne de pompiers de Rosewood" },
       "type": "FireDepartment",
-      "position": { "x": 8138, "y": 11735 },
+      "position": [8138, 11735],
       "description": { "en": "<p>…</p>", "fr": "<p>…</p>" },
       "custom-icon": false
     }
@@ -87,7 +87,7 @@ When the repository also has data for that mod, the higher version wins: the mod
   - `id`: unique identifier in the form `<key>:<lowercase-name-with-hyphens>` (`muldraugh:west-point-fire-department`). It must never change once published, even if the name changes: other files use it to invalidate POIs. A POI without an `id` is displayed but cannot be invalidated.
   - `name`: name shown on hover and on the card. Object per language (`en`, `fr`, …) or plain string (treated as `en`).
   - `type` (optional): category, which selects the icon, its color, and the translated label. Recognized types (ignoring case, hyphens, and spaces): `FireDepartment`, `Police`, `Hospital`, `Pharmacy`, `GroceryStore`, `Restaurant`, `Cafe`, `Bar`, `GasStation`, `GunStore`, `Hardware`, `Mechanic`, `Clothing`, `Bookstore`, `Library`, `Hotel`, `School`, `Bank`, `Church`, `Warehouse`, `Military`, `Motel`, `TrailerPark`, `Farm`, `Prison`, `Office`, `PostOffice`, `ElectronicsStore`, `SportsStore`, `Mall`, `Museum`, `TrainStation`, `Airport`, `Boat`, `Camping`, `Lumberjacks`, `GatedCommunity`, `HorseRanch`, `Race`, `Stadium`, `Park`, `Shop`, `Factory`, `Government`, `Cemetery`, `Theater`, `Media`, `Gym`, `Brewery`, `Utility`, `Abandoned`, `Entertainment`, `CommunityCenter`, `Other`, and some synonyms (`FireStation`, `Clinic`, `Supermarket`, `Garage`, `Jail`, `Ranch`, `Store`, `TownHall`, `Cinema`, `Distillery`, …). An unknown type keeps a generic icon and is displayed as-is (`GolfCourse` → "Golf Course").
-  - `position`: `{ "x": …, "y": … }` or `[x, y]`, in tiles, using the game's coordinates (for a modded map, its original position: pModZ applies the offset itself if the map was moved).
+  - `position`: `[x, y]` (or `{ "x": …, "y": … }`), in tiles, using the game's coordinates (for a modded map, its original position: pModZ applies the offset itself if the map was moved).
   - `description` (optional): card text, per language or plain string. Limited HTML: `p`, `br`, `b`, `strong`, `i`, `em`, `u`, `s`, `small`, `span`, `ul`, `ol`, `li`, `h3`, `h4`, `blockquote`, `hr`. Other tags are reduced to their text (links, images, and scripts removed), and all attributes are ignored.
   - `custom-icon` (optional): `false`, or the name of a type to use its icon without changing the displayed category.
 
