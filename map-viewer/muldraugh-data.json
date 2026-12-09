@@ -5965,6 +5965,20 @@
             "custom-icon": false
         },
         {
+            "id": "muldraugh:gas-doe-valley",
+            "name": {
+                "en": "Gas Station of Doe Valley",
+                "fr": "Station essence de Doe Valley"
+            },
+            "type": "GasStation",
+            "position": [5474, 9710],
+            "description": {
+				"en": "<p>No franchise logo, no loyalty card, and nobody left to ask if you want a receipt. Just fuel, stale snacks, and a lot of empty road.</p>",
+				"fr": "<p>Pas d'enseigne, pas de carte de fidélité, et plus personne pour vous demander si vous voulez un ticket. Juste de l'essence, des snacks rassis et beaucoup de route déserte.</p>"
+			},
+            "custom-icon": false
+        },
+        {
             "id": "muldraugh:gas-2-go-muldraugh",
             "name": {
                 "en": "Gas 2 Go (Muldraugh)",
