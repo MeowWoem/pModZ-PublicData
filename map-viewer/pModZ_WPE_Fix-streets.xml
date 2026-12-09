@@ -1,0 +1,33 @@
+<streets version="1">
+    <street name="Dixie Highway (Route 31W)" width="9">
+        <points>
+            <point x="11776.0" y="7183.0"/>
+            <point x="12232.0" y="7183.0"/>
+            <point x="12232.5" y="6834.5"/>
+            <point x="12315.5" y="6834.0"/>
+            <point x="12316.0" y="6687.0"/>
+            <point x="12330.5" y="6658.0"/>
+            <point x="12346.5" y="6642.0"/>
+            <point x="12374.5" y="6628.0"/>
+            <point x="12576.5" y="6628.0"/>
+            <point x="12601.0" y="6616.0"/>
+            <point x="12622.5" y="6594.0"/>
+            <point x="12635.0" y="6569.0"/>
+            <point x="12635.0" y="6400.0"/>
+        </points>
+    </street>
+    <street name="Northern Railroad (Muldraugh - Doe Valley)" width="8">
+        <points>
+            <point x="12620.5" y="6400.0"/>
+            <point x="12620.0" y="6564.0"/>
+            <point x="12576.0" y="6608.0"/>
+            <point x="12306.5" y="6608.5"/>
+            <point x="12294.5" y="6620.5"/>
+            <point x="12294.5" y="6761.0"/>
+            <point x="12286.5" y="6769.5"/>
+            <point x="12186.5" y="6769.5"/>
+            <point x="12178.5" y="6777.0"/>
+            <point x="12178.5" y="7680.0"/>
+        </points>
+    </street>
+</streets>

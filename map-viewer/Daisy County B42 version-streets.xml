@@ -66,4 +66,15 @@
             <point x="9766.0" y="7781.0"/>
         </points>
     </street>
+    <street name="Northwestern Railroad (Muldraugh - Brandenburg)" width="8">
+        <points>
+            <point x="9728.0" y="8071.5"/>
+            <point x="9993.0" y="8071.5"/>
+            <point x="10012.5" y="8090.5"/>
+            <point x="10413.5" y="8090.5"/>
+            <point x="10432.5" y="8071.5"/>
+            <point x="10724.0" y="8071.5"/>
+            <point x="10752.0" y="8099.0"/>
+        </points>
+    </street>
 </streets>
