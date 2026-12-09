@@ -1,0 +1,44 @@
+{
+  "hide-name": true,
+  "pois": [
+    {
+      "id": "westpointexpansion:west-point-train-station",
+      "name": {
+        "en": "West Point Train Station",
+        "fr": "Gare de West Point"
+      },
+      "type": "TrainStation",
+      "position": {
+        "x": 12169,
+        "y": 6855
+      },
+      "description": {
+        "en": "<p>The next train is not coming. Neither is the one after that.</p>",
+        "fr": "<p>Le prochain train n'arrivera pas. Celui d'après non plus.</p>"
+      },
+      "custom-icon": false
+    },
+    {
+      "id": "westpointexpansion:west-point-fire-department",
+      "name": {
+        "en": "West Point Fire Department",
+        "fr": "Caserne de pompiers de West Point"
+      },
+      "type": "FireDepartment",
+      "position": {
+        "x": 12317,
+        "y": 6983
+      },
+      "description": {
+        "en": "<p>Axes, fire trucks and very sturdy jackets. Everything a modern survivor could ask for.</p>",
+        "fr": "<p>Des haches, des camions de pompiers et des vestes très solides. Tout ce qu'un survivant moderne peut désirer.</p>"
+      },
+      "custom-icon": false
+    }
+  ],
+  "invalidate-pois": [
+    "muldraugh:worms-hooks",
+    "muldraugh:west-point-fire-department",
+    "muldraugh:west-point-train-station"
+  ]
+}
