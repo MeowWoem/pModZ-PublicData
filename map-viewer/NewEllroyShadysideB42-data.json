@@ -8,7 +8,10 @@
 			"fr": "Fossoil (New Ellroy)"
 		  },
 		  "type": "GasStation",
-		  "position": [5269, 10401],
+		  "position": {
+			"x": 5270,
+			"y": 10401
+		  },
 		  "description": {
 			"en": "<p>Kentucky's favourite gas station. The fuel is still in the tanks underground, waiting for someone with a generator.</p>",
 			"fr": "<p>La station préférée du Kentucky. L'essence dort encore dans les cuves, en attendant quelqu'un avec un groupe électrogène.</p>"
