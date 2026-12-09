@@ -1,0 +1,31 @@
+<streets version="1">
+    <street name="Otter Creek Road" width="8">
+        <points>
+            <point x="5888.0" y="6769.0"/>
+            <point x="6400.0" y="6769.0"/>
+        </points>
+    </street>
+    <street name="Doe Valley Ct" width="8">
+        <points>
+            <point x="6089.0" y="6697.5"/>
+            <point x="6088.0" y="6669.0"/>
+            <point x="6094.5" y="6662.5"/>
+            <point x="6133.0" y="6662.5"/>
+            <point x="6140.5" y="6666.0"/>
+            <point x="6148.0" y="6673.5"/>
+            <point x="6153.0" y="6676.0"/>
+            <point x="6232.0" y="6676.5"/>
+            <point x="6236.0" y="6680.0"/>
+            <point x="6237.5" y="6694.0"/>
+        </points>
+    </street>
+    <street name="West Maple St" width="8">
+        <points>
+            <point x="6014.0" y="6656.0"/>
+            <point x="6014.0" y="6691.0"/>
+            <point x="6016.0" y="6694.5"/>
+            <point x="6020.0" y="6697.5"/>
+            <point x="6262.5" y="6698.5"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,49 @@
+<streets version="1">
+    <street name="Inferno Road" width="8">
+        <points>
+            <point x="9958.0" y="10752.0"/>
+            <point x="9958.0" y="10657.0"/>
+            <point x="9904.0" y="10549.0"/>
+            <point x="9904.0" y="9789.0"/>
+        </points>
+    </street>
+    <street name="KY-163" width="8">
+        <points>
+            <point x="9728.0" y="9789.0"/>
+            <point x="9904.0" y="9789.0"/>
+        </points>
+    </street>
+    <street name="Old Mill Road" width="8">
+        <points>
+            <point x="10496.0" y="9737.0"/>
+            <point x="10436.0" y="9737.0"/>
+            <point x="10332.0" y="9789.0"/>
+            <point x="9904.0" y="9789.0"/>
+        </points>
+    </street>
+    <street name="McCoy Road" width="8">
+        <points>
+            <point x="10029.5" y="9728.0"/>
+            <point x="10030.0" y="9789.0"/>
+        </points>
+    </street>
+    <street name="McCoy Road" width="8">
+        <points>
+            <point x="10271.0" y="9728.0"/>
+            <point x="10274.0" y="9731.0"/>
+            <point x="10334.0" y="9761.0"/>
+            <point x="10388.0" y="9761.0"/>
+        </points>
+    </street>
+    <street name="Boone Road" width="8">
+        <points>
+            <point x="10496.0" y="10051.0"/>
+            <point x="10395.0" y="10051.0"/>
+            <point x="10387.0" y="10045.0"/>
+            <point x="10387.0" y="9998.5"/>
+            <point x="10378.5" y="9989.5"/>
+            <point x="10064.5" y="9990.0"/>
+            <point x="10063.5" y="9789.0"/>
+        </points>
+    </street>
+</streets>

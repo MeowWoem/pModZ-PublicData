@@ -1,0 +1,8 @@
+<streets version="1">
+    <street name="KY-60" width="8">
+        <points>
+            <point x="3754.0" y="7680.0"/>
+            <point x="3754.0" y="6656.0"/>
+        </points>
+    </street>
+</streets>

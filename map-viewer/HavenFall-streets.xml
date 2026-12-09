@@ -1,0 +1,37 @@
+<streets version="1">
+    <street name="KY-60" width="9">
+        <points>
+            <point x="4319.5" y="9472.0"/>
+            <point x="4205.0" y="9243.5"/>
+            <point x="4096.0" y="9135.0"/>
+        </points>
+    </street>
+    <street name="Deerhead Road" width="8">
+        <points>
+            <point x="4096.0" y="8893.0"/>
+            <point x="4211.0" y="8892.0"/>
+            <point x="4211.0" y="9195.0"/>
+            <point x="4183.5" y="9221.5"/>
+        </points>
+    </street>
+    <street name="Leaffall Road" width="8">
+        <points>
+            <point x="4956.0" y="9472.0"/>
+            <point x="4941.5" y="9457.5"/>
+            <point x="4935.0" y="9443.0"/>
+            <point x="4935.5" y="9300.5"/>
+            <point x="4927.5" y="9285.5"/>
+            <point x="4883.5" y="9241.5"/>
+            <point x="4850.5" y="9225.5"/>
+            <point x="4221.0" y="9224.5"/>
+            <point x="4206.5" y="9233.0"/>
+            <point x="4199.0" y="9237.5"/>
+        </points>
+    </street>
+    <street name="Deerhead Road" width="8">
+        <points>
+            <point x="4213.5" y="9229.0"/>
+            <point x="4211.0" y="9195.0"/>
+        </points>
+    </street>
+</streets>

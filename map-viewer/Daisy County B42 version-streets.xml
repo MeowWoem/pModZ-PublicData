@@ -1,0 +1,69 @@
+<streets version="1">
+    <street name="Raccoon Road" width="9">
+        <points>
+            <point x="9728.0" y="7781.0"/>
+            <point x="9912.0" y="7781.0"/>
+            <point x="9926.0" y="7774.0"/>
+            <point x="9934.0" y="7766.0"/>
+            <point x="9941.0" y="7752.0"/>
+            <point x="9941.0" y="7495.0"/>
+            <point x="9950.0" y="7477.0"/>
+            <point x="9967.0" y="7460.0"/>
+            <point x="9985.0" y="7451.0"/>
+            <point x="10673.0" y="7451.0"/>
+            <point x="10687.0" y="7444.0"/>
+            <point x="10696.0" y="7435.0"/>
+            <point x="10703.0" y="7421.0"/>
+            <point x="10703.0" y="7168.0"/>
+        </points>
+    </street>
+    <street name="Riverside Road" width="9">
+        <points>
+            <point x="9728.0" y="8059.0"/>
+            <point x="10740.0" y="8059.0"/>
+            <point x="10752.0" y="8064.5"/>
+        </points>
+    </street>
+    <street name="Locust Road" width="8">
+        <points>
+            <point x="10698.0" y="7221.5"/>
+            <point x="10601.0" y="7221.5"/>
+            <point x="10573.0" y="7220.5"/>
+            <point x="10565.0" y="7207.5"/>
+            <point x="10554.5" y="7197.0"/>
+            <point x="10541.5" y="7190.0"/>
+            <point x="10525.0" y="7190.0"/>
+            <point x="10520.0" y="7184.5"/>
+            <point x="10519.5" y="7138.0"/>
+            <point x="10512.5" y="7126.0"/>
+            <point x="10505.5" y="7120.0"/>
+            <point x="10350.0" y="7119.0"/>
+        </points>
+    </street>
+    <street name="Marston Road" width="8">
+        <points>
+            <point x="10600.0" y="7168.0"/>
+            <point x="10600.0" y="7221.0"/>
+        </points>
+    </street>
+    <street name="Lipstick Road" width="8">
+        <points>
+            <point x="10308.0" y="7168.0"/>
+            <point x="10308.5" y="7210.0"/>
+        </points>
+    </street>
+    <street name="Lilliput Road" width="8">
+        <points>
+            <point x="9894.5" y="7825.0"/>
+            <point x="9792.0" y="7825.5"/>
+            <point x="9785.0" y="7818.0"/>
+            <point x="9784.0" y="7781.0"/>
+        </points>
+    </street>
+    <street name="Mercer Road" width="8">
+        <points>
+            <point x="9767.0" y="7671.0"/>
+            <point x="9766.0" y="7781.0"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,28 @@
+<streets version="1">
+    <street name="KY-60" width="9">
+        <points>
+            <point x="6400.0" y="11204.5"/>
+            <point x="5299.0" y="11204.0"/>
+            <point x="4959.0" y="11034.0"/>
+            <point x="4864.0" y="10938.5"/>
+        </points>
+    </street>
+    <street name="Fallas Back Road" width="8">
+        <points>
+            <point x="5218.0" y="10752.0"/>
+            <point x="5217.5" y="11105.0"/>
+            <point x="5217.0" y="11118.0"/>
+            <point x="5236.0" y="11155.0"/>
+            <point x="5264.0" y="11186.5"/>
+        </points>
+    </street>
+    <street name="Deer Trail Road" width="8">
+        <points>
+            <point x="6400.0" y="10494.5"/>
+            <point x="6373.0" y="10516.5"/>
+            <point x="6311.5" y="10578.5"/>
+            <point x="6295.5" y="10610.5"/>
+            <point x="6295.0" y="11204.0"/>
+        </points>
+    </street>
+</streets>

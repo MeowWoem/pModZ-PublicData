@@ -1,0 +1,33 @@
+<streets version="1">
+    <street name="KY-60" width="9">
+        <points>
+            <point x="9984.0" y="11204.5"/>
+            <point x="10752.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Dixie Highway (Route 31W)" width="9">
+        <points>
+            <point x="10592.0" y="10752.0"/>
+            <point x="10592.0" y="11263.5"/>
+        </points>
+    </street>
+    <street name="Carpenter Test Road" width="8">
+        <points>
+            <point x="10525.0" y="10752.0"/>
+            <point x="10525.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Inferno Road" width="8">
+        <points>
+            <point x="9984.0" y="10877.0"/>
+            <point x="9986.0" y="10878.0"/>
+            <point x="10052.0" y="10878.0"/>
+            <point x="10052.0" y="10941.5"/>
+            <point x="10119.0" y="10942.0"/>
+            <point x="10127.0" y="10946.0"/>
+            <point x="10133.0" y="10952.0"/>
+            <point x="10137.0" y="10960.0"/>
+            <point x="10137.0" y="11204.5"/>
+        </points>
+    </street>
+</streets>

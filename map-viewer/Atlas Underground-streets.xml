@@ -1,0 +1,26 @@
+<streets version="1">
+    <street name="Dixie Highway (Route 31W)" width="9">
+        <points>
+            <point x="10592.0" y="11263.5"/>
+            <point x="10592.0" y="12544.0"/>
+        </points>
+    </street>
+    <street name="KY-163" width="9">
+        <points>
+            <point x="10752.0" y="12324.5"/>
+            <point x="10592.0" y="12324.5"/>
+        </points>
+    </street>
+    <street name="Fiddler's Trail" width="9">
+        <points>
+            <point x="9728.0" y="12324.0"/>
+            <point x="10592.0" y="12324.5"/>
+        </points>
+    </street>
+    <street name="Patton St" width="8">
+        <points>
+            <point x="10364.0" y="12544.0"/>
+            <point x="10363.5" y="12324.5"/>
+        </points>
+    </street>
+</streets>

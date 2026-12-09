@@ -1,0 +1,69 @@
+<streets version="1">
+    <street name="Smith Road" width="8">
+        <points>
+            <point x="2816.0" y="10852.0"/>
+            <point x="3056.5" y="10852.0"/>
+        </points>
+    </street>
+    <street name="Freedom Road" width="8">
+        <points>
+            <point x="3118.5" y="11008.0"/>
+            <point x="3056.0" y="10882.5"/>
+            <point x="3056.0" y="9984.0"/>
+        </points>
+    </street>
+    <street name="Payne Road" width="8">
+        <points>
+            <point x="3840.0" y="10917.0"/>
+            <point x="3823.5" y="10925.0"/>
+            <point x="3395.0" y="10925.5"/>
+            <point x="3362.5" y="10908.5"/>
+            <point x="3319.5" y="10865.5"/>
+            <point x="3292.0" y="10852.0"/>
+            <point x="3056.5" y="10852.0"/>
+        </points>
+    </street>
+    <street name="Wilde Road" width="8">
+        <points>
+            <point x="3768.5" y="11008.0"/>
+            <point x="3768.0" y="10925.0"/>
+        </points>
+    </street>
+    <street name="Echo Close" width="8">
+        <points>
+            <point x="3662.5" y="10925.5"/>
+            <point x="3662.0" y="10963.0"/>
+            <point x="3665.5" y="10969.5"/>
+            <point x="3669.0" y="10973.0"/>
+            <point x="3674.0" y="10975.0"/>
+            <point x="3768.0" y="10975.5"/>
+        </points>
+    </street>
+    <street name="Main St" width="8">
+        <points>
+            <point x="3599.5" y="11008.0"/>
+            <point x="3599.5" y="10925.5"/>
+        </points>
+    </street>
+    <street name="Peacekeeper Road" width="8">
+        <points>
+            <point x="3414.5" y="10961.0"/>
+            <point x="3599.5" y="10961.5"/>
+        </points>
+    </street>
+    <street name="Winter Dr" width="8">
+        <points>
+            <point x="3564.5" y="11008.0"/>
+            <point x="3564.5" y="10961.5"/>
+        </points>
+    </street>
+    <street name="Creek Lane" width="8">
+        <points>
+            <point x="3414.5" y="11008.0"/>
+            <point x="3414.5" y="10961.0"/>
+            <point x="3414.5" y="10925.5"/>
+            <point x="3415.0" y="10894.0"/>
+            <point x="3566.0" y="10892.5"/>
+        </points>
+    </street>
+</streets>

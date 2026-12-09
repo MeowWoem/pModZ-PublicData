@@ -1,0 +1,12 @@
+<streets version="1">
+    <street name="KY-79" width="8">
+        <points>
+            <point x="6656.0" y="14607.0"/>
+            <point x="6590.0" y="14607.0"/>
+            <point x="6492.0" y="14558.0"/>
+            <point x="6306.0" y="14372.0"/>
+            <point x="6260.0" y="14349.0"/>
+            <point x="6144.0" y="14349.0"/>
+        </points>
+    </street>
+</streets>
