@@ -9,4 +9,12 @@
             <point x="6144.0" y="14349.0"/>
         </points>
     </street>
+    <street name="Southwestern Railroad (Fort Knox - Irvington)" width="8">
+        <points>
+            <point x="6656.0" y="14625.0"/>
+            <point x="6526.0" y="14623.5"/>
+            <point x="6267.0" y="14365.5"/>
+            <point x="6144.0" y="14366.5"/>
+        </points>
+    </street>
 </streets>

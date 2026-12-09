@@ -30,4 +30,30 @@
             <point x="12178.5" y="7680.0"/>
         </points>
     </street>
+    <street name="Caroline Staunton Road" width="8">
+        <points>
+            <point x="13199.5" y="6466.0"/>
+            <point x="12718.5" y="6466.0"/>
+            <point x="12686.0" y="6450.0"/>
+            <point x="12635.0" y="6448.0"/>
+        </points>
+    </street>
+    <street name="Salt River Rd" width="8">
+        <points>
+            <point x="13200.0" y="6598.5"/>
+            <point x="13199.5" y="6466.0"/>
+        </points>
+    </street>
+    <street name="Bearcamp Road" width="8">
+        <points>
+            <point x="13199.5" y="6400.0"/>
+            <point x="13199.5" y="6466.0"/>
+        </points>
+    </street>
+    <street name="Vincent Road" width="8">
+        <points>
+            <point x="12750.0" y="6400.0"/>
+            <point x="12750.5" y="6466.0"/>
+        </points>
+    </street>
 </streets>

@@ -1,0 +1,31 @@
+<streets version="1">
+    <street name="Old Muldraugh Station Branch Line" width="8">
+        <points>
+            <point x="11874.5" y="10496.0"/>
+            <point x="11874.5" y="10615.0"/>
+            <point x="11901.0" y="10641.5"/>
+        </points>
+    </street>
+    <street name="Southern Railroad (Muldraugh - Fort Knox)" width="8">
+        <points>
+            <point x="11901.5" y="10496.0"/>
+            <point x="11901.5" y="11520.0"/>
+        </points>
+    </street>
+    <street name="KY-60" width="9">
+        <points>
+            <point x="11520.0" y="11204.5"/>
+            <point x="12895.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="KY-163" width="9">
+        <points>
+            <point x="11671.5" y="11520.0"/>
+            <point x="11672.0" y="11496.0"/>
+            <point x="12021.5" y="11497.5"/>
+            <point x="12020.0" y="11386.5"/>
+            <point x="12591.0" y="11387.0"/>
+            <point x="12591.0" y="11204.5"/>
+        </points>
+    </street>
+</streets>
