@@ -2,6 +2,7 @@
 	"hide-streets": true,
 	"labels": [
 		{ "name": "New Ellroy", "style": "town", "position": [5402, 10268]},
+		{ "name": "Shadyside Asylum", "style": "place", "position": [6215, 10068]},
 		{ "name": "Shadyside Lake", "style": "water", "position": [5781, 10071]},
 		{ "name": "Shadyside Slough", "style": "water-nofade", "position": [5604, 10183]},
 		{ "name": "Ellroy Lake", "style": "water", "position": [5624, 10047]},
