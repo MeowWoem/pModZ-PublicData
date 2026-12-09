@@ -71,14 +71,15 @@ When the repository also has data for that mod, the higher version wins: the mod
     |---|---|---|---|
     | `town` | towns and cities | 4.5 | 0 to 13 (from afar) |
     | `place` | places (parks, camps, trailer parks…) | 0.6 | 13.5 to 16.5 (up close) |
+    | `forest` | forests | 5 | 0 to 13 (from afar) |
     | `water` | water | 0.666 | 0 to 24 |
     | `water-small` | small lakes and ponds | 0.6 | 0 to 24 |
     | `water-medium` | large lakes | 3.05 | 0 to 14.5 |
     | `water-nofade` | rivers | 3 | 0 to 24 |
 
-    `forest` and `building` labels from the game are not shown by the Viewer, so they are not accepted.
+    `building` labels from the game are not shown by the Viewer, so they are not accepted.
   - `position`: `[x, y]` (or `{ "x": …, "y": … }`) in tiles, using the game's coordinates (original position for a modded map, like POIs).
-  - `scale` (optional, greater than 0): text size, like `setScale` in `worldmap-annotations.lua`. The style alone does not set the size in the game (Ohio River is 3, Salt River 0.666, both `water-nofade`), so set it to match the importance of the name. Vanilla values: Louisville 10, other towns 4 to 4.5, Ohio River 3, Dark Wallow Lake 3.05, Wadsworth Lake 0.95, other lakes and Salt River 0.6 to 0.666, places 0.6. The Viewer keeps the order but narrows the range (towns 13 to 18 px, water 11 to 18 px, places always 12 px).
+  - `scale` (optional, greater than 0): text size, like `setScale` in `worldmap-annotations.lua`. The style alone does not set the size in the game (Ohio River is 3, Salt River 0.666, both `water-nofade`), so set it to match the importance of the name. Vanilla values: Louisville 10, other towns 4 to 4.5, Ohio River 3, Dark Wallow Lake 3.05, Wadsworth Lake 0.95, other lakes and Salt River 0.6 to 0.666, forests 5 to 5.1, places 0.6. The Viewer keeps the order but narrows the range (towns 13 to 18 px, forests 12 to 17 px, water 11 to 18 px, places always 12 px).
   - A name used several times (a long river) is simply repeated with different positions.
 
 - `pois`: points of interest.
@@ -93,4 +94,4 @@ When the repository also has data for that mod, the higher version wins: the mod
 
 Language: the app's language, otherwise `en`, otherwise the first available one.
 
-A place name from the in-game map (`text-place` from `worldmap-annotations.lua`) is hidden when a POI with the same name (in any language) is within 400 tiles.
+A place name (`place` style, from `worldmap-annotations.lua` or `labels`) that has a POI with the same name (in any language) within 400 tiles is written under that POI's icon instead of at its own position, and is not listed twice in the search. If the POI is hidden (its category is filtered out), the name goes back to its own position.
