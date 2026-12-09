@@ -6,6 +6,7 @@ pModZ reads these files for the Maps page Viewer tab: map labels (city, place an
 
 - `maps-versions.json`: the list of maps that have data, along with their version.
 - `<key>-data.json`: data for a map. `muldraugh` is the vanilla map (all vanilla POIs, across all cities); it is always loaded.
+- `<key>-streets.xml` (optional): streets and railways added to that map, in the game's `streets.xml` format (see below). It uses the same version as `<key>-data.json` in `maps-versions.json`.
 
 ```json
 {
@@ -18,9 +19,9 @@ For a modded map, the key is the mod ID or the map folder name (`media/maps/<fol
 
 ## Updating
 
-Edit the `<key>-data.json` file, then **change its version** in `maps-versions.json` (any different value). pModZ checks `maps-versions.json` at most every 30 minutes and only downloads files whose version has changed or that it does not have yet. Offline, it keeps the last copy (`%APPDATA%\pmodz\cache\map-viewer\`).
+Edit the `<key>-data.json` (or `<key>-streets.xml`) file, then **change its version** in `maps-versions.json` (any different value). pModZ checks `maps-versions.json` at most every 30 minutes and only downloads files whose version has changed or that it does not have yet. Offline, it keeps the last copy (`%APPDATA%\pmodz\cache\map-viewer\`).
 
-To test before publishing: place the file in `%APPDATA%\pmodz\map-viewer.local\<key>-data.json`. It takes precedence over the repository file, with no version needed.
+To test before publishing: place the file in `%APPDATA%\pmodz\map-viewer.local\<key>-data.json` (and `<key>-streets.xml`). It takes precedence over the repository file, with no version needed.
 
 ## Data shipped by a mod
 
@@ -62,9 +63,10 @@ When the repository also has data for that mod, the higher version wins: the mod
 ```
 
 - `name` (optional): overrides the city names for this map (city labels from its `worldmap-annotations.lua` or `map.info`). Has no effect for `muldraugh`.
+- `hide-streets` (optional): `true` hides the streets and railways of every other map (vanilla included) on the cells of this map, cut exactly at the cell borders. Use it for a map that replaces vanilla cells without shipping its own `streets.xml`, so old roads no longer run through it. The map's own streets and every `<key>-streets.xml` are always kept. Has no effect for `muldraugh`.
 - `hide-name` (optional): `true` hides every city name the app found for this map (from its `worldmap-annotations.lua` or `map.info`). `name` then has no effect. Use it with `labels` to replace wrong or duplicated names.
 - `labels` (optional): names to write on the map, like the labels of the in-game map (`worldmap-annotations.lua`). They are displayed like the map's own labels, with or without `hide-name`. A label that is invalid (no name, unknown style, bad position) is skipped.
-  - `name`: the text. Use `\n` for a line break.
+  - `name`: the text. Use `\n` for a line break. Write it in normal case (`Shadyside Lake`): a name written entirely in capitals is shown in title case (`DEERHEAD LAKE` → `Deerhead Lake`), like the game's own labels.
   - `style`: the kind of label, which decides how it is drawn, when it is shown and which Viewer switch controls it. Same names as the game, with or without `text-`:
 
     | `style` | Used for | Default `scale` | Shown at game map zoom |
@@ -78,9 +80,8 @@ When the repository also has data for that mod, the higher version wins: the mod
     | `water-nofade` | rivers | 3 | 0 to 24 |
 
     `building` labels from the game are not shown by the Viewer, so they are not accepted.
-  - `position`: `[x, y]` (or `{ "x": …, "y": … }`) in tiles, using the game's coordinates (original position for a modded map, like POIs).
+  - `position`: `[x, y]` (or `{ "x": …, "y": … }`) in tiles, using the game's coordinates (original position for a modded map, like POIs). To write the same name in several places (a long river), give a list of positions instead: `[[5624, 10047], [5480, 10190]]`. If one of them is invalid, the whole label is skipped.
   - `scale` (optional, greater than 0): text size, like `setScale` in `worldmap-annotations.lua`. The style alone does not set the size in the game (Ohio River is 3, Salt River 0.666, both `water-nofade`), so set it to match the importance of the name. Vanilla values: Louisville 10, other towns 4 to 4.5, Ohio River 3, Dark Wallow Lake 3.05, Wadsworth Lake 0.95, other lakes and Salt River 0.6 to 0.666, forests 5 to 5.1, places 0.6. The Viewer keeps the order but narrows the range (towns 13 to 18 px, forests 12 to 17 px, water 11 to 18 px, places always 12 px).
-  - A name used several times (a long river) is simply repeated with different positions.
 
 - `pois`: points of interest.
   - `id`: unique identifier in the form `<key>:<lowercase-name-with-hyphens>` (`muldraugh:west-point-fire-department`). It must never change once published, even if the name changes: other files use it to invalidate POIs. A POI without an `id` is displayed but cannot be invalidated.
@@ -95,3 +96,26 @@ When the repository also has data for that mod, the higher version wins: the mod
 Language: the app's language, otherwise `en`, otherwise the first available one.
 
 A place name (`place` style, from `worldmap-annotations.lua` or `labels`) that has a POI with the same name (in any language) within 400 tiles is written under that POI's icon instead of at its own position, and is not listed twice in the search. If the POI is hidden (its category is filtered out), the name goes back to its own position.
+
+## `<key>-streets.xml` Format
+
+Same format as the game's `media/maps/<map>/streets.xml`, so the file can be copied as is into a mod:
+
+```xml
+<streets version="1">
+    <street name="Ellroy Rd" width="8">
+        <points>
+            <point x="5402.0" y="10268.0"/>
+            <point x="5480.5" y="10268.0"/>
+        </points>
+    </street>
+</streets>
+```
+
+- Coordinates in tiles, using the game's coordinates (original position for a modded map, like POIs).
+- `width` in tiles: 9 and more is drawn as a major road. Vanilla values go from 3 (railways, trails) to 17 (highways); most streets are 5 to 8.
+- A name containing `Railroad` or `Branch Line` is drawn as a railway.
+
+The easiest way to write it is the street editor of the Viewer (Tools > Edit streets): it saves `<key>-streets.xml` and `<key>-data.json` (with `hide-streets`) in `%APPDATA%\pmodz\map-viewer.local\`, ready to be copied here. A mod can also ship `pmodz/streets.xml` next to its `pmodz/map-data.json`.
+
+The editor starts from the newest data it knows for that map: its local copy if there is one, otherwise the repository file or the mod's own `pmodz/` files (the newer version wins, as above). It records where it started in a `based-on` field of `<key>-data.json` (source, version and a fingerprint of the content). pModZ ignores this field everywhere else, so it can stay in a published file. When the repository or the mod later changes, the Viewer warns that the local copy hides newer data and lets you compare both, then keep your edits or take the new data.
