@@ -1,0 +1,221 @@
+<streets version="1">
+    <street name="Fallas Back Road" width="8">
+        <points>
+            <point x="5218.0" y="10752.0"/>
+            <point x="5217.5" y="10492.5"/>
+            <point x="5258.5" y="10410.5"/>
+            <point x="5257.5" y="9945.5"/>
+            <point x="5268.0" y="9924.0"/>
+            <point x="5285.5" y="9908.0"/>
+            <point x="5416.5" y="9906.5"/>
+            <point x="5418.0" y="9728.0"/>
+        </points>
+    </street>
+    <street name="Twitst Road" width="8">
+        <points>
+            <point x="5924.5" y="9728.0"/>
+            <point x="5924.0" y="9877.0"/>
+            <point x="5772.0" y="9877.0"/>
+            <point x="5766.0" y="9880.0"/>
+            <point x="5756.5" y="9889.5"/>
+            <point x="5745.5" y="9895.0"/>
+            <point x="5657.0" y="9895.0"/>
+            <point x="5653.0" y="9897.5"/>
+            <point x="5640.5" y="9909.5"/>
+            <point x="5554.0" y="9909.5"/>
+            <point x="5542.0" y="9908.0"/>
+            <point x="5428.0" y="9907.5"/>
+            <point x="5416.5" y="9906.5"/>
+        </points>
+    </street>
+    <street name="Twin Lakes Road" width="8">
+        <points>
+            <point x="5700.5" y="10308.5"/>
+            <point x="5700.5" y="9945.0"/>
+            <point x="5693.0" y="9931.0"/>
+            <point x="5677.0" y="9915.0"/>
+            <point x="5666.5" y="9909.5"/>
+            <point x="5640.5" y="9909.5"/>
+        </points>
+    </street>
+    <street name="Main St" width="8">
+        <points>
+            <point x="5258.5" y="10389.0"/>
+            <point x="5449.5" y="10390.0"/>
+            <point x="5450.0" y="10417.5"/>
+            <point x="5512.5" y="10418.0"/>
+            <point x="5511.5" y="10349.0"/>
+            <point x="5449.5" y="10349.5"/>
+            <point x="5449.5" y="10390.0"/>
+        </points>
+    </street>
+    <street name="Oak Court" width="8">
+        <points>
+            <point x="5459.5" y="10317.5"/>
+            <point x="5460.0" y="10349.5"/>
+        </points>
+    </street>
+    <street name="Elm Court" width="8">
+        <points>
+            <point x="5500.5" y="10318.0"/>
+            <point x="5501.5" y="10349.0"/>
+        </points>
+    </street>
+    <street name="Southside St" width="8">
+        <points>
+            <point x="5679.0" y="10308.5"/>
+            <point x="5679.0" y="10364.5"/>
+            <point x="5512.0" y="10364.5"/>
+        </points>
+    </street>
+    <street name="Creekside Drive" width="8">
+        <points>
+            <point x="5568.0" y="10253.0"/>
+            <point x="5567.5" y="10364.5"/>
+            <point x="5568.0" y="10389.5"/>
+            <point x="5596.0" y="10418.5"/>
+            <point x="5596.5" y="10441.5"/>
+        </points>
+    </street>
+    <street name="Meadow Lane" width="8">
+        <points>
+            <point x="5556.0" y="10441.5"/>
+            <point x="5596.5" y="10441.5"/>
+            <point x="5660.5" y="10442.0"/>
+            <point x="5660.5" y="10364.5"/>
+        </points>
+    </street>
+    <street name="Shadyside Drive" width="8">
+        <points>
+            <point x="6214.0" y="10093.5"/>
+            <point x="6192.0" y="10093.0"/>
+            <point x="6182.0" y="10083.5"/>
+            <point x="6181.5" y="10056.0"/>
+            <point x="6192.0" y="10046.0"/>
+            <point x="6239.0" y="10045.5"/>
+            <point x="6250.5" y="10056.0"/>
+            <point x="6252.0" y="10082.0"/>
+            <point x="6239.5" y="10093.5"/>
+            <point x="6214.0" y="10093.5"/>
+            <point x="6215.0" y="10133.0"/>
+            <point x="6215.0" y="10184.0"/>
+            <point x="6204.0" y="10206.5"/>
+            <point x="6113.5" y="10297.0"/>
+            <point x="6090.5" y="10308.5"/>
+            <point x="5997.0" y="10309.0"/>
+        </points>
+    </street>
+    <street name="Shadyside Road" width="8">
+        <points>
+            <point x="5997.0" y="10309.0"/>
+            <point x="5568.0" y="10308.5"/>
+        </points>
+    </street>
+    <street name="South Shadyside" width="8">
+        <points>
+            <point x="5749.0" y="10308.5"/>
+            <point x="5749.5" y="10403.5"/>
+            <point x="5756.5" y="10418.0"/>
+            <point x="5766.5" y="10428.5"/>
+            <point x="5782.5" y="10436.0"/>
+            <point x="5966.5" y="10436.5"/>
+            <point x="5978.5" y="10430.0"/>
+            <point x="5993.5" y="10415.0"/>
+            <point x="5997.5" y="10406.5"/>
+            <point x="5997.0" y="10309.0"/>
+        </points>
+    </street>
+    <street name="Lakeview Acres" width="8">
+        <points>
+            <point x="5689.5" y="10146.5"/>
+            <point x="5689.5" y="10150.0"/>
+            <point x="5685.5" y="10154.5"/>
+            <point x="5669.0" y="10154.5"/>
+            <point x="5654.0" y="10162.5"/>
+            <point x="5633.5" y="10183.5"/>
+            <point x="5624.0" y="10202.5"/>
+            <point x="5624.5" y="10364.5"/>
+        </points>
+    </street>
+    <street name="Maple St" width="8">
+        <points>
+            <point x="5568.0" y="10253.0"/>
+            <point x="5624.0" y="10253.5"/>
+        </points>
+    </street>
+    <street name="Bridges Road" width="8">
+        <points>
+            <point x="5409.0" y="10278.5"/>
+            <point x="5568.0" y="10278.5"/>
+        </points>
+    </street>
+    <street name="Ellroy Ave" width="8">
+        <points>
+            <point x="5362.0" y="10423.5"/>
+            <point x="5361.5" y="10344.5"/>
+            <point x="5368.0" y="10331.0"/>
+            <point x="5377.5" y="10321.0"/>
+            <point x="5401.0" y="10309.0"/>
+            <point x="5406.5" y="10301.5"/>
+            <point x="5405.5" y="10198.0"/>
+            <point x="5258.0" y="10197.5"/>
+        </points>
+    </street>
+    <street name="Whispering Woods Road" width="8">
+        <points>
+            <point x="5348.5" y="9969.0"/>
+            <point x="5377.0" y="9969.0"/>
+            <point x="5384.5" y="9973.0"/>
+            <point x="5386.5" y="9978.0"/>
+            <point x="5386.0" y="10049.0"/>
+            <point x="5389.0" y="10053.0"/>
+            <point x="5392.5" y="10055.0"/>
+            <point x="5448.5" y="10055.0"/>
+            <point x="5485.5" y="10055.0"/>
+            <point x="5491.0" y="10059.0"/>
+            <point x="5492.5" y="10085.0"/>
+            <point x="5492.5" y="10138.0"/>
+            <point x="5492.5" y="10160.0"/>
+            <point x="5487.5" y="10168.5"/>
+            <point x="5477.5" y="10178.5"/>
+            <point x="5469.0" y="10183.0"/>
+            <point x="5418.0" y="10184.0"/>
+            <point x="5412.0" y="10187.5"/>
+            <point x="5405.5" y="10198.0"/>
+        </points>
+    </street>
+    <street name="Memorial Drive" width="8">
+        <points>
+            <point x="5341.5" y="10301.5"/>
+            <point x="5352.5" y="10302.0"/>
+            <point x="5380.0" y="10288.0"/>
+            <point x="5406.5" y="10288.0"/>
+        </points>
+    </street>
+    <street name="West Shore Woods" width="8">
+        <points>
+            <point x="5258.0" y="10305.5"/>
+            <point x="5195.0" y="10305.5"/>
+            <point x="5165.5" y="10275.5"/>
+            <point x="5164.0" y="10026.0"/>
+            <point x="5187.5" y="10002.5"/>
+            <point x="5257.5" y="10002.5"/>
+        </points>
+    </street>
+    <street name="Old Mans Wlak Road" width="8">
+        <points>
+            <point x="5324.0" y="10508.5"/>
+            <point x="5217.5" y="10508.0"/>
+        </points>
+    </street>
+    <street name="Twin Sisters Close" width="8">
+        <points>
+            <point x="5516.0" y="9728.0"/>
+            <point x="5519.0" y="9736.5"/>
+            <point x="5529.5" y="9743.0"/>
+            <point x="5612.5" y="9743.5"/>
+            <point x="5620.0" y="9739.0"/>
+            <point x="5624.0" y="9728.0"/>
+        </points>
+    </street>
+</streets>

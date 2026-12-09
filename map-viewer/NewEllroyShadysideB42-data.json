@@ -1,0 +1,14 @@
+{
+	"hide-streets": true,
+	"labels": [
+		{ "name": "New Ellroy", "style": "town", "position": [5402, 10268]},
+		{ "name": "Shadyside Lake", "style": "water", "position": [5781, 10071]},
+		{ "name": "Shadyside Slough", "style": "water-small", "position": [5604, 10183]},
+		{ "name": "Ellroy Lake", "style": "water", "position": [5624, 10047]},
+		{ "name": "Timber's Pond", "style": "water", "position": [5481, 10256]},
+		{ "name": "Ellroy Creek", "style": "water-small", "position": [[5530, 10145], [5528, 10223], [5556, 10248], [5558, 10324], [5543, 10405]]},
+		{ "name": "James Lake", "style": "water", "position": [5218, 10323]},
+		{ "name": "Timberline Bog", "style": "water", "position": [5490, 10465]},
+		{ "name": "James River", "style": "water-small", "position": [[5442, 10296], [5340, 10336], [5318, 10412]]}
+	]
+}
