@@ -1,6 +1,6 @@
 # pModZ Viewer Data
 
-pModZ reads these files for the Maps page Viewer tab: fixed city names and points of interest (POIs), without updating the app.
+pModZ reads these files for the Maps page Viewer tab: map labels (city, place and water names) and points of interest (POIs), without updating the app.
 
 ## Files
 
@@ -22,15 +22,31 @@ Edit the `<key>-data.json` file, then **change its version** in `maps-versions.j
 
 To test before publishing: place the file in `%APPDATA%\pmodz\map-viewer.local\<key>-data.json`. It takes precedence over the repository file, with no version needed.
 
+## Data shipped by a mod
+
+A mod can ship its own data in `<version folder>/pmodz/map-data.json` (the folder that holds the `mod.info` pModZ uses, such as `42`), or else in `common/pmodz/map-data.json`. Same format as `<key>-data.json`, plus an optional `version` field:
+
+```json
+{
+  "version": "1.2.0",
+  "pois": []
+}
+```
+
+pModZ reads it when the mod is enabled in the profile (and, for a map mod, when one of its maps is active). Positions are those of the mod's own map: pModZ applies the offset if the map was moved. A mod without maps can ship one too, to add points of interest or to invalidate some, with world positions.
+
+When the repository also has data for that mod, the higher version wins: the mod's `version` is compared with the one in `maps-versions.json`, number by number (`0.0.10` is higher than `0.0.9`). On a tie, or when the mod's file has no `version`, the repository file wins. A file in `map-viewer.local` always wins.
+
 ## `<key>-data.json` Format
 
 ```json
 {
   "name": "Wheatfield Town",
   "hide-name": false,
-  "cities": {
-    "Alton": [15549, 10000]
-  },
+  "labels": [
+    { "name": "Alton", "style": "town", "position": [15549, 10000] },
+    { "name": "Shadyside Lake", "style": "water-small", "position": [5781, 10071], "scale": 0.95 }
+  ],
   "pois": [
     {
       "id": "muldraugh:rosewood-fire-department",
@@ -46,8 +62,25 @@ To test before publishing: place the file in `%APPDATA%\pmodz\map-viewer.local\<
 ```
 
 - `name` (optional): overrides the city names for this map (city labels from its `worldmap-annotations.lua` or `map.info`). Has no effect for `muldraugh`.
-- `hide-name` (optional): `true` hides every city name the app found for this map (from its `worldmap-annotations.lua` or `map.info`). `name` then has no effect. Use it with `cities` to replace wrong or duplicated names.
-- `cities` (optional): city names to add, as `"Name": [x, y]` in tiles, using the game's coordinates (original position for a modded map, like POIs). They are displayed like the map's own city names, with or without `hide-name`.
+- `hide-name` (optional): `true` hides every city name the app found for this map (from its `worldmap-annotations.lua` or `map.info`). `name` then has no effect. Use it with `labels` to replace wrong or duplicated names.
+- `labels` (optional): names to write on the map, like the labels of the in-game map (`worldmap-annotations.lua`). They are displayed like the map's own labels, with or without `hide-name`. A label that is invalid (no name, unknown style, bad position) is skipped.
+  - `name`: the text. Use `\n` for a line break.
+  - `style`: the kind of label, which decides how it is drawn, when it is shown and which Viewer switch controls it. Same names as the game, with or without `text-`:
+
+    | `style` | Used for | Default `scale` | Shown at game map zoom |
+    |---|---|---|---|
+    | `town` | towns and cities | 4.5 | 0 to 13 (from afar) |
+    | `place` | places (parks, camps, trailer parks…) | 0.6 | 13.5 to 16.5 (up close) |
+    | `water` | water | 0.666 | 0 to 24 |
+    | `water-small` | small lakes and ponds | 0.6 | 0 to 24 |
+    | `water-medium` | large lakes | 3.05 | 0 to 14.5 |
+    | `water-nofade` | rivers | 3 | 0 to 24 |
+
+    `forest` and `building` labels from the game are not shown by the Viewer, so they are not accepted.
+  - `position`: `[x, y]` (or `{ "x": …, "y": … }`) in tiles, using the game's coordinates (original position for a modded map, like POIs).
+  - `scale` (optional, greater than 0): text size, like `setScale` in `worldmap-annotations.lua`. The style alone does not set the size in the game (Ohio River is 3, Salt River 0.666, both `water-nofade`), so set it to match the importance of the name. Vanilla values: Louisville 10, other towns 4 to 4.5, Ohio River 3, Dark Wallow Lake 3.05, Wadsworth Lake 0.95, other lakes and Salt River 0.6 to 0.666, places 0.6. The Viewer keeps the order but narrows the range (towns 13 to 18 px, water 11 to 18 px, places always 12 px).
+  - A name used several times (a long river) is simply repeated with different positions.
+
 - `pois`: points of interest.
   - `id`: unique identifier in the form `<key>:<lowercase-name-with-hyphens>` (`muldraugh:west-point-fire-department`). It must never change once published, even if the name changes: other files use it to invalidate POIs. A POI without an `id` is displayed but cannot be invalidated.
   - `name`: name shown on hover and on the card. Object per language (`en`, `fr`, …) or plain string (treated as `en`).

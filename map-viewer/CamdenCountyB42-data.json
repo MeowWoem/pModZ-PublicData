@@ -1,9 +1,9 @@
 {
 	"hide-name": true,
-	"cities": {
-		"Alton": [15549, 10000],
-		"Montgomery": [14852, 12389],
-		"Ingles": [16582, 12993],
-		"Suggs": [17115, 11707]
-	}
+	"labels": [
+		{ "name": "Alton", "style": "town", "position": [15549, 10000] },
+		{ "name": "Montgomery", "style": "town", "position": [14852, 12389] },
+		{ "name": "Ingles", "style": "town", "position": [16582, 12993] },
+		{ "name": "Suggs", "style": "town", "position": [17115, 11707] }
+	]
 }
