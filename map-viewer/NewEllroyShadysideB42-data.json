@@ -14,6 +14,19 @@
 			"fr": "<p>La station préférée du Kentucky. L'essence dort encore dans les cuves, en attendant quelqu'un avec un groupe électrogène.</p>"
 		  },
 		  "custom-icon": false
+		},
+		{
+		  "name": {
+			"en": "E.P. Tools (New Ellroy)",
+			"fr": "E.P. Tools (New Ellroy)"
+		  },
+		  "type": "Hardware",
+		  "position": [5376, 10345],
+		  "description": {
+			"en": "<p>Tools for every job. Your job now: survive.</p>",
+			"fr": "<p>Des outils pour tous les travaux. Votre travail maintenant : survivre.</p>"
+		  },
+		  "custom-icon": false
 		}
 	],
 	"labels": [
